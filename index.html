@@ -78,7 +78,7 @@ html{-webkit-text-size-adjust:100%}
 <p style="margin:24px 0 28px;font-size:20px;line-height:1.55;color:#2a1a0e;max-width:560px;background:#e6d0a0;padding:14px 18px;border:3px solid #2a1a0e">Five years running engineering crews. Still rides out on the side to fix bugs in Quickwit and Tantivy, lock down supply chains, and fuzz parsers until they confess.</p>
 <div style="display:flex;gap:14px;flex-wrap:wrap;pointer-events:auto"><a href="https://www.linkedin.com/in/osyniakov" style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 22px;background:#2a1a0e;color:#e6d0a0;text-decoration:none;border:3px solid #2a1a0e">Hire the man ↗</a><a href="https://github.com/osyniakov" style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 22px;background:#e6d0a0;color:#2a1a0e;text-decoration:none;border:3px solid #2a1a0e">GitHub ↗</a></div>
 <p style="margin:26px 0 0;font-size:16px;line-height:1.55;font-style:italic;max-width:560px;background:#e6d0a0;padding:12px 16px;border:3px solid #2a1a0e;pointer-events:auto">“You see, in this world there’s two kinds of engineers, my friend: those who pin their dependencies, and those who get pwned. <b>You pin.</b>”</p>
-<p style="margin:14px 0 0;font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#f4d58a;background:#2a1a0e;display:inline-block;padding:6px 12px">Tip: click anywhere in the desert. Fire a shot, start the score.</p>
+<p style="margin:14px 0 0;font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#f4d58a;background:#2a1a0e;display:inline-block;padding:6px 12px">Tap anywhere to start the score. Tap the desert to fire a shot.</p>
 </div>
 <!-- wanted poster -->
 <div class="poster" style="transform:rotate(2deg);background:#efdcae;border:4px solid #2a1a0e;outline:2px solid #2a1a0e;outline-offset:5px;padding:28px 26px;text-align:center;box-shadow:10px 12px 0 rgba(42,26,14,.45)">
@@ -161,10 +161,11 @@ html{-webkit-text-size-adjust:100%}
     if(ctx)return ctx;
     var AC=window.AudioContext||window.webkitAudioContext; if(!AC)return null;
     var c=ctx=new AC();
-    master=c.createGain(); master.gain.value=.55;
+    master=c.createGain(); master.gain.value=1;
+    var comp=c.createDynamicsCompressor(); comp.connect(c.destination);
     var d=c.createDelay(); d.delayTime.value=.42;
     var fb=c.createGain(); fb.gain.value=.38; var wet=c.createGain(); wet.gain.value=.38;
-    master.connect(c.destination); master.connect(d); d.connect(fb); fb.connect(d); d.connect(wet); wet.connect(c.destination);
+    master.connect(comp); master.connect(d); d.connect(fb); fb.connect(d); d.connect(wet); wet.connect(comp);
     var len=c.sampleRate*2, buf=c.createBuffer(1,len,c.sampleRate), ch=buf.getChannelData(0);
     for(var i=0;i<len;i++)ch[i]=Math.random()*2-1; noise=buf; return c;
   }
@@ -174,17 +175,17 @@ html{-webkit-text-size-adjust:100%}
     g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+.8);
     o.connect(fl);fl.connect(g);g.connect(master);o.start(t);o.stop(t+.85);}
   function hoof(f,t){var c=ctx,o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*.5,t+.05);
-    g.gain.setValueAtTime(.16,t);g.gain.exponentialRampToValueAtTime(.0001,t+.07);o.connect(g);g.connect(master);o.start(t);o.stop(t+.08);}
+    g.gain.setValueAtTime(.3,t);g.gain.exponentialRampToValueAtTime(.0001,t+.07);o.connect(g);g.connect(master);o.start(t);o.stop(t+.08);}
   function whistle(m,t,dur){var c=ctx,o=c.createOscillator(),g=c.createGain(),v=c.createOscillator(),vg=c.createGain();
     o.type='sine';o.frequency.value=hz(m);v.frequency.value=5.4;vg.gain.value=5;v.connect(vg);vg.connect(o.frequency);
-    g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(.13,t+.12);g.gain.setValueAtTime(.13,t+dur-.1);g.gain.linearRampToValueAtTime(.0001,t+dur+.15);
+    g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(.3,t+.12);g.gain.setValueAtTime(.3,t+dur-.1);g.gain.linearRampToValueAtTime(.0001,t+dur+.15);
     o.connect(g);g.connect(master);o.start(t);v.start(t);o.stop(t+dur+.2);v.stop(t+dur+.2);}
   var lead=[[0,74,3],[3,72,1],[4,69,4],[8,70,3],[11,69,1],[12,65,4],[16,74,3],[19,77,1],[20,76,2],[22,74,2],[24,72,6],[32,74,3],[35,72,1],[36,69,4],[40,70,3],[43,72,1],[44,74,4],[48,77,3],[51,76,1],[52,74,2],[54,72,2],[56,69,8]];
   function play(s,t){
     var bar=Math.floor(s/16)%4,roots=[38,38,34,33],chord=[[50,53,57],[50,53,57],[46,50,53],[45,49,52]][bar];
     if(s%4===0)hoof(1150,t); if(s%4===1)hoof(780,t);
-    if(s%8===0)pluck(hz(roots[bar]),t,.3); if(s%8===4)pluck(hz(roots[bar]+7),t,.2);
-    if(s%2===0)pluck(hz(chord[(s/2)%3]+12),t,.09);
+    if(s%8===0){pluck(hz(roots[bar]),t,.3);pluck(hz(roots[bar]+12),t,.22);} if(s%8===4){pluck(hz(roots[bar]+7),t,.2);pluck(hz(roots[bar]+19),t,.14);}
+    if(s%2===0)pluck(hz(chord[(s/2)%3]+12),t,.2);
     for(var i=0;i<lead.length;i++)if(lead[i][0]===s)whistle(lead[i][1],t,lead[i][2]*.36-.05);
   }
   function sched(){while(next<ctx.currentTime+.4){play(step,next);next+=.36;step=(step+1)%64;}}
@@ -206,6 +207,16 @@ html{-webkit-text-size-adjust:100%}
     var o=c.createOscillator(),og=c.createGain(); o.frequency.setValueAtTime(140,t); o.frequency.exponentialRampToValueAtTime(40,t+.2);
     og.gain.setValueAtTime(.6,t); og.gain.exponentialRampToValueAtTime(.0001,t+.25); o.connect(og); og.connect(master); o.start(t); o.stop(t+.3);
   }
+  function unlock(){
+    try{ if(navigator.audioSession) navigator.audioSession.type='playback'; }catch(e){}
+    try{ var a=document.createElement('audio'); a.setAttribute('playsinline',''); a.src='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA='; var pr=a.play(); if(pr&&pr.catch)pr.catch(function(){}); }catch(e){}
+  }
+  function first(){
+    document.removeEventListener('click',first,true); document.removeEventListener('touchend',first,true);
+    try{unlock();startMusic();}catch(e){}
+  }
+  document.addEventListener('click',first,true); document.addEventListener('touchend',first,true);
+  document.addEventListener('visibilitychange',function(){ if(ctx){ if(document.hidden)ctx.suspend(); else ctx.resume(); } });
   btn.addEventListener('click',function(e){
     try{startMusic();bang();}catch(err){}
     var r=hero.getBoundingClientRect(),x=50+Math.random()*40,y=20+Math.random()*60;
