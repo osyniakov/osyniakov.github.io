@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://osyniakov.github.io/assets/og-wanted.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Wanted poster: Oleksii Syniakov, dead or alive-and-shipping, reward 18 merged PRs">
+<meta property="og:image:alt" content="Wanted poster: Oleksii Syniakov, dead or alive-and-shipping, reward 19 merged PRs">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Oleksii Syniakov — The Good, the Bad &amp; the Ugly">
 <meta name="twitter:image" content="https://osyniakov.github.io/assets/og-wanted.jpg">
@@ -82,6 +82,20 @@ html.intro body{overflow:hidden}
 .duel-meta{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:18px;font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
 .duel-meta b{font-family:Rye,serif;font-weight:400;font-size:24px;letter-spacing:0;color:#8f2f14}
 #duel-share{display:none;margin:16px auto 0;min-height:44px;padding:0 20px;font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;background:#e6d0a0;color:#2a1a0e;border:3px solid #2a1a0e;cursor:pointer}
+:root{--sk0:#e8a23c;--sk1:#c9701f;--sk2:#dd8a2b;--sun:#f4d58a;--m1:#8c3e18;--m2:#4a210e;--ink:#2a1a0e;--inksh:#f4d58a}
+.sk0{fill:var(--sk0)}.sk1{fill:var(--sk1)}.sk2{fill:var(--sk2)}.sun{fill:var(--sun)}.m1{fill:var(--m1)}.m2{fill:var(--m2)}
+.msg{max-width:88%;padding:11px 15px;font-size:15px;line-height:1.55}
+.msg.bot{align-self:flex-start;background:#2a1a0e;color:#e6d0a0}.msg.bot a{color:#f4d58a}
+.msg.me{align-self:flex-end;background:#e6d0a0;border:2px solid #2a1a0e}
+.chip{min-height:44px;padding:0 14px;font-family:Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:12px;font-weight:700;background:#e6d0a0;color:#2a1a0e;border:2px solid #2a1a0e;cursor:pointer}
+.chip:hover{background:#2a1a0e;color:#f4d58a}
+#sh-input::placeholder{color:#6b5436;opacity:1}
+.kids{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.kidcard{display:block;background:#e6d0a0;color:#2a1a0e;border:4px solid #14100a;padding:20px 16px;text-decoration:none;box-shadow:5px 6px 0 rgba(0,0,0,.4);transition:transform .15s}
+.kidcard:nth-child(odd){transform:rotate(-1.4deg)}.kidcard:nth-child(even){transform:rotate(1.2deg)}
+.kidcard:hover,.kidcard:focus-visible{transform:rotate(0) translateY(-4px);color:#2a1a0e}
+.kidcard b{display:block;font-family:Rye,serif;font-weight:400;font-size:28px;line-height:1.05;margin-bottom:6px}
+@media (max-width:900px){.kids{grid-template-columns:repeat(2,minmax(0,1fr))}.kids .kidcard:last-child{grid-column:1/-1}}
 @media (prefers-reduced-motion:reduce){.grain,.flick,.scr{animation:none}}
 </style>
 </head>
@@ -97,17 +111,17 @@ html.intro body{overflow:hidden}
 <div style="position:relative;overflow:hidden;background:#e6d0a0;color:#2a1a0e;font-family:'Special Elite','Courier New',monospace">
 <div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:50;mix-blend-mode:multiply"><svg class="grain" width="120%" height="120%" style="position:absolute;left:-10%;top:-10%;opacity:.28"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg></div>
 <!-- ticker -->
-<div style="background:#2a1a0e;color:#e6d0a0;font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.18em;font-size:13px;text-transform:uppercase;padding:6px 20px;display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;align-items:center" class="topbar"><span>Munich Territory · Est. 2016</span><span class="nav" style="display:flex;gap:28px;align-items:center"><a href="#good">The Good</a><a href="#bad">The Bad</a><a href="#ugly">The Ugly</a><a href="#duel">The Duel</a><a href="#posse">The Jobs</a></span></div>
+<div style="background:#2a1a0e;color:#e6d0a0;font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.18em;font-size:13px;text-transform:uppercase;padding:6px 20px;display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;align-items:center" class="topbar"><span>Munich Territory · Est. 2016</span><span class="nav" style="display:flex;gap:28px;align-items:center"><a href="#good">The Good</a><a href="#bad">The Bad</a><a href="#ugly">The Ugly</a><a href="#duel">The Duel</a><a href="#sheriff">Sheriff</a><a href="#posse">The Jobs</a><a href="#kids">Kids</a></span></div>
 
 <!-- hero: sun-baked desert -->
 <div id="hero" class="flick" style="position:relative;background:#d98a2b;overflow:hidden;border-bottom:6px solid #2a1a0e;cursor:crosshair">
 <svg aria-hidden="true" viewBox="0 0 1280 520" preserveAspectRatio="xMidYMax slice" style="position:absolute;inset:0;width:100%;height:100%">
-<rect width="1280" height="520" fill="#e8a23c"/>
-<rect y="0" width="1280" height="170" fill="#c9701f"/>
-<rect y="170" width="1280" height="120" fill="#dd8a2b"/>
-<circle cx="980" cy="250" r="120" fill="#f4d58a"/>
-<path d="M0 520V400L120 340 200 370 330 300 430 360 520 330 620 400 760 330 880 380 1010 310 1120 370 1280 330V520Z" fill="#8c3e18"/>
-<path d="M0 520V450L180 420 360 460 560 430 800 465 1040 435 1280 460V520Z" fill="#4a210e"/>
+<rect class="sk0" width="1280" height="520" fill="#e8a23c"/>
+<rect class="sk1" y="0" width="1280" height="170" fill="#c9701f"/>
+<rect class="sk2" y="170" width="1280" height="120" fill="#dd8a2b"/>
+<circle class="sun" cx="980" cy="250" r="120" fill="#f4d58a"/>
+<path d="M0 520V400L120 340 200 370 330 300 430 360 520 330 620 400 760 330 880 380 1010 310 1120 370 1280 330V520Z" class="m1" fill="#8c3e18"/>
+<path d="M0 520V450L180 420 360 460 560 430 800 465 1040 435 1280 460V520Z" class="m2" fill="#4a210e"/>
 <g fill="#2a1a0e"><path d="M170 520v-120h-18v-40h8v28h10v-60h16v90h10v-30h8v32h-10v100z"/><path d="M1130 520v-150h-16v-40h8v28h8v-50h16v80h10v-24h8v30h-10v126z"/></g>
 </svg>
 <button id="shoot" type="button" aria-label="Fire a shot at the poster (sound effect, adds a bullet hole)" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;border:0;background:transparent;cursor:crosshair;z-index:1"></button>
@@ -119,34 +133,37 @@ html.intro body{overflow:hidden}
 
 <div class="hero-grid" style="position:relative;z-index:2;pointer-events:none;max-width:1180px;margin:0 auto;padding:98px 40px 106px;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:56px;align-items:center">
 <div>
-<div style="font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.3em;text-transform:uppercase;font-size:14px;color:#2a1a0e;margin-bottom:16px">A film by nobody · starring one engineering manager</div>
-<h1 class="h1" style="margin:0;font-family:Rye,serif;font-weight:400;font-size:88px;line-height:.98;color:#2a1a0e;text-shadow:3px 3px 0 #f4d58a">Oleksii<br>Syniakov</h1>
+<div style="font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.3em;text-transform:uppercase;font-size:14px;color:var(--ink);margin-bottom:16px">A film by nobody · starring one engineering manager</div>
+<h1 class="h1" style="margin:0;font-family:Rye,serif;font-weight:400;font-size:88px;line-height:.98;color:var(--ink);text-shadow:3px 3px 0 var(--inksh)">Oleksii<br>Syniakov</h1>
 <p style="margin:24px 0 28px;font-size:20px;line-height:1.55;color:#2a1a0e;max-width:560px;background:#e6d0a0;padding:14px 18px;border:3px solid #2a1a0e">Five years running engineering crews. Still rides out on the side to fix bugs in Quickwit and Tantivy, lock down supply chains, and fuzz parsers until they confess.</p>
 <div style="display:flex;gap:14px;flex-wrap:wrap;pointer-events:auto"><a href="https://www.linkedin.com/in/osyniakov" style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 22px;background:#2a1a0e;color:#e6d0a0;text-decoration:none;border:3px solid #2a1a0e">Hire the man ↗</a><a href="https://github.com/osyniakov" style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 22px;background:#e6d0a0;color:#2a1a0e;text-decoration:none;border:3px solid #2a1a0e">GitHub ↗</a></div>
 <p style="margin:26px 0 0;font-size:16px;line-height:1.55;font-style:italic;max-width:560px;background:#e6d0a0;padding:12px 16px;border:3px solid #2a1a0e;pointer-events:auto">“You see, in this world there’s two kinds of engineers, my friend: those who pin their dependencies, and those who get pwned. <b>You pin.</b>”</p>
 <p style="margin:14px 0 0;font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#f4d58a;background:#2a1a0e;display:inline-block;padding:6px 12px">Tap anywhere to start the score. Tap the desert to fire a shot.</p>
 </div>
 <!-- wanted poster -->
-<div class="poster" style="transform:rotate(2deg);background:#efdcae;border:4px solid #2a1a0e;outline:2px solid #2a1a0e;outline-offset:5px;padding:28px 26px;text-align:center;box-shadow:10px 12px 0 rgba(42,26,14,.45)">
+<div style="text-align:center"><div class="poster" style="transform:rotate(2deg);background:#efdcae;border:4px solid #2a1a0e;outline:2px solid #2a1a0e;outline-offset:5px;padding:28px 26px;text-align:center;box-shadow:10px 12px 0 rgba(42,26,14,.45)">
 <div style="font-family:Rye,serif;font-size:60px;line-height:1;color:#8f2f14">WANTED</div>
 <div style="font-family:Oswald,sans-serif;letter-spacing:.3em;font-size:13px;font-weight:700;margin:6px 0 14px">DEAD OR ALIVE-AND-SHIPPING</div>
 <img src="/assets/wanted-portrait.jpg" width="640" height="736" alt="Portrait of Oleksii Syniakov in aviator sunglasses, sepia-toned like an old wanted poster" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border:3px solid #2a1a0e;background:#c9a96a">
 <div style="font-family:Rye,serif;font-size:26px;margin:14px 0 4px">O. SYNIAKOV</div>
 <div style="font-size:14px;line-height:1.5">For crimes against untested code, unpinned dependencies and slow pull requests.</div>
-<div style="font-size:13px;line-height:1.5;margin-top:8px;font-style:italic">Last seen pinning a SHA near you. Approach with a clean rebase. Armed with <code style="font-family:inherit">git blame</code>.</div>
-<div style="margin-top:14px;border-top:3px double #2a1a0e;padding-top:12px"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;font-weight:700">REWARD</div><div style="font-family:Rye,serif;font-size:34px;color:#8f2f14;line-height:1.1">18 MERGED PRs</div></div>
+<div style="font-size:13px;line-height:1.5;margin-top:8px;font-style:italic"><span id="last-seen">Last seen pinning a SHA near you. Approach with a clean rebase. Armed with <code style="font-family:inherit">git blame</code>.</span></div>
+<div style="margin-top:14px;border-top:3px double #2a1a0e;padding-top:12px"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;font-weight:700">REWARD</div><div style="font-family:Rye,serif;font-size:34px;color:#8f2f14;line-height:1.1"><span id="reward-n">19 MERGED PRs</span></div></div>
+</div>
+<a href="/assets/wanted-poster.pdf" download style="display:inline-block;margin-top:22px;pointer-events:auto;font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;padding:13px 20px;min-height:44px;background:#2a1a0e;color:#f4d58a;text-decoration:none;border:3px solid #2a1a0e">Download the poster (PDF) ↓</a>
 </div>
 </div>
 </div>
 
 <!-- stats -->
 <div style="background:#2a1a0e;color:#e6d0a0"><div class="pad stats" style="max-width:1180px;margin:0 auto;padding:28px 40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;text-align:center">
-<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">18</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">PRs merged upstream</div></div>
+<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1"><span id="stat-prs">19</span></div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">PRs merged upstream</div></div>
 <div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">5 yrs</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">as Engineering Manager</div></div>
 <div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">3</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">panics caught by fuzzing</div></div>
 <div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">150+</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">agent commits, Aug 2026</div></div>
 </div>
-<div style="text-align:center;padding:0 24px 18px;font-size:13px;font-style:italic;color:#d8c490">* No stand-ups were harmed in the making of these numbers.</div></div>
+<div style="text-align:center;padding:0 24px 18px;font-size:13px;font-style:italic;color:#d8c490">* No stand-ups were harmed in the making of these numbers.</div>
+<div style="max-width:1180px;margin:0 auto;padding:4px 20px 28px;display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap"><div id="sign" aria-live="polite" style="background:#5a3a1c;border:3px solid #f4d58a;padding:12px 22px;font-family:Rye,serif;font-size:clamp(17px,4.2vw,22px);line-height:1.3;color:#f4d58a;text-align:center;max-width:760px;box-shadow:4px 5px 0 rgba(0,0,0,.45)">“Pin your dependencies, partner.”</div><button id="sign-next" type="button" style="min-height:44px;padding:0 16px;background:transparent;color:#f4d58a;border:2px solid #f4d58a;font-family:Oswald,sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:12px;font-weight:700;cursor:pointer">Another one</button></div></div>
 
 <div class="pad" style="max-width:1180px;margin:0 auto;padding:0 40px">
 <!-- THE GOOD -->
@@ -159,7 +176,7 @@ html.intro body{overflow:hidden}
 <div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/quickwit/pull/5969" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #5969 ↗</a></span><span>Add OpenSSF Scorecard workflow</span><span style="text-align:right;font-size:14px">Nov 2025</span></div>
 <div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/quickwit/pull/5944" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #5944 ↗</a></span><span>Pin GitHub Action dependencies to commit SHAs</span><span style="text-align:right;font-size:14px">Oct 2025</span></div>
 </div>
-<p style="margin:14px 0 0;text-align:center;font-size:15px">Thirteen more on file at <a href="https://github.com/quickwit-oss/quickwit" style="color:#8f2f14">quickwit-oss/quickwit</a> and the Helm charts.</p>
+<p style="margin:14px 0 0;text-align:center;font-size:15px">More on file at <a href="https://github.com/quickwit-oss/quickwit" style="color:#8f2f14">quickwit-oss/quickwit</a> and the Helm charts.</p>
 <p class="bigquote" style="margin:10px 0 0;text-align:center;font-size:16px;font-style:italic">“When you have to merge, merge. Don’t comment.” — every maintainer, eventually</p>
 </div>
 
@@ -193,6 +210,13 @@ html.intro body{overflow:hidden}
 <div style="text-align:center"><button id="duel-share" type="button">Challenge a friend</button></div>
 <div id="duel-live" aria-live="polite" style="position:absolute;left:-9999px"></div>
 </div></div>
+<div id="sheriff" class="pad sect" style="max-width:1180px;margin:0 auto;padding:56px 40px 64px;border-top:4px double #2a1a0e">
+<div style="text-align:center;margin-bottom:28px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#8f2f14">CHAPTER V · THE SHERIFF’S OFFICE</div><h2 class="chh" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;font-size:84px;line-height:1">Ask the Sheriff</h2><p style="margin:0 auto;max-width:620px;font-size:17px;line-height:1.55">Questions about the man? The sheriff keeps the file. <i>(Keyword-powered, no AI, and nothing leaves your browser.)</i></p></div>
+<div style="max-width:760px;margin:0 auto;border:4px solid #2a1a0e;background:#efdcae">
+<div id="sh-log" role="log" aria-live="polite" aria-label="Conversation with the sheriff" style="padding:20px;min-height:230px;max-height:420px;overflow-y:auto;display:flex;flex-direction:column;gap:12px"></div>
+<div id="sh-chips" style="display:flex;flex-wrap:wrap;gap:8px;padding:0 20px 16px"></div>
+<form id="sh-form" style="display:flex;border-top:4px solid #2a1a0e"><label for="sh-input" style="position:absolute;left:-9999px">Ask the sheriff a question</label><input id="sh-input" type="text" autocomplete="off" maxlength="120" placeholder="Ask about open source, fuzzing, hiring…" style="flex:1;min-width:0;border:0;border-radius:0;padding:16px;font-family:inherit;font-size:16px;background:#e6d0a0;color:#2a1a0e"><button type="submit" style="min-height:52px;padding:0 22px;background:#2a1a0e;color:#f4d58a;border:0;font-family:Oswald,sans-serif;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px;cursor:pointer">Ask</button></form>
+</div></div>
 <div style="background:#14100a;color:#e6d0a0;text-align:center;padding:30px 24px;border-top:6px solid #2a1a0e;border-bottom:2px solid #6b5436"><div style="font-family:Oswald,sans-serif;letter-spacing:.5em;font-size:13px;color:#f4d58a">— INTERMISSION —</div><div style="font-family:Rye,serif;font-size:28px;margin-top:8px">Please silence your Slack notifications. This is a saloon.</div></div>
 <!-- THE JOBS -->
 <div id="posse" style="background:#2a1a0e;color:#e6d0a0;border-top:6px solid #8f2f14"><div class="pad" style="max-width:1180px;margin:0 auto;padding:64px 40px">
@@ -204,7 +228,10 @@ html.intro body{overflow:hidden}
 <div style="border:3px solid #6b5436;padding:22px;flex:1"><div style="font-family:Rye,serif;font-size:24px;color:#f4d58a;margin-bottom:6px"><a href="/m3sh.html" style="text-decoration:none">m3sh assistant ↗</a></div><div style="font-size:14px;line-height:1.6">A weekend RAG widget answering questions over a documentation set.</div></div>
 <div style="border:3px solid #6b5436;padding:22px;flex:1"><div style="font-family:Rye,serif;font-size:24px;color:#f4d58a;margin-bottom:6px">Play! &amp; Shop!</div><div style="font-size:14px;line-height:1.6">Toddler games on a single canvas. Zero dependencies.</div><div style="font-size:14px;margin-top:10px;line-height:2"><a href="/play/">Play</a> · <a href="/shop/">Shop</a> · <a href="/cook/">Pizza</a> · <a href="/wash/">Car wash</a> · <a href="/vet/">Vet</a></div></div>
 </div></div>
-<div style="margin-top:56px;padding-top:24px;border-top:2px solid #6b5436;text-align:center"><div style="font-family:Rye,serif;font-size:clamp(34px,10vw,44px);color:#f4d58a;margin-bottom:6px">Adiós, amigo.</div><div style="font-size:15px;font-style:italic;margin-bottom:14px">main is protected. So am I.</div><div class="foot" style="font-size:14px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap"><span>© 2026 Oleksii Syniakov · Munich</span><span>♪ Original synthesized score. No Morricone was harmed.</span><a href="https://www.linkedin.com/in/osyniakov">LinkedIn</a><a href="https://github.com/osyniakov">GitHub</a></div></div>
+<div id="kids" style="margin-top:64px;padding-top:44px;border-top:2px solid #6b5436"><div style="text-align:center;margin-bottom:28px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#f4d58a">THE LITTLE DEPUTIES</div><h2 class="jh" style="margin:6px 0 10px;font-family:Rye,serif;font-weight:400;font-size:64px;line-height:1;color:#f4d58a">Kids’ Corner</h2><p style="margin:0 auto;max-width:620px;font-size:16px;line-height:1.6">Toddler games, built for an iPad and a very small sheriff. One canvas each, zero dependencies, zero ads, zero tantrums.*</p></div>
+<div class="kids"><a class="kidcard" href="/play/"><b>Play!</b><span style="font-size:14px;line-height:1.5">Tap, discover, repeat.</span></a><a class="kidcard" href="/shop/"><b>Shop!</b><span style="font-size:14px;line-height:1.5">Supermarket checkout.</span></a><a class="kidcard" href="/cook/"><b>Pizza!</b><span style="font-size:14px;line-height:1.5">Run the pizza kitchen.</span></a><a class="kidcard" href="/wash/"><b>Wash!</b><span style="font-size:14px;line-height:1.5">The car wash.</span></a><a class="kidcard" href="/vet/"><b>Doctor!</b><span style="font-size:14px;line-height:1.5">The animal doctor.</span></a></div>
+<p style="margin:18px 0 0;text-align:center;font-size:13px;font-style:italic;color:#d8c490">*Results may vary. The sheriff accepts no liability for snack-related incidents.</p></div>
+<div style="margin-top:56px;padding-top:24px;border-top:2px solid #6b5436;text-align:center"><div style="font-family:Rye,serif;font-size:clamp(34px,10vw,44px);color:#f4d58a;margin-bottom:6px">Adiós, amigo.</div><div style="font-size:15px;font-style:italic;margin-bottom:14px">main is protected. So am I.</div><div class="foot" style="font-size:14px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap"><span>© 2026 Oleksii Syniakov · Munich</span><span>♪ Original synthesized score. No Morricone was harmed.</span><span id="sky-label"></span><a href="https://www.linkedin.com/in/osyniakov">LinkedIn</a><a href="https://github.com/osyniakov">GitHub</a></div></div>
 </div></div>
 </div>
 </div>
@@ -348,6 +375,105 @@ html.intro body{overflow:hidden}
       if(navigator.share){navigator.share({text:text,url:url}).catch(function(){});}
       else if(navigator.clipboard){navigator.clipboard.writeText(text+' '+url).then(function(){share.textContent='Copied!';setTimeout(function(){share.textContent='Challenge a friend';},1800);});}
     });
+  })();
+
+  /* ---------- sky follows the visitor's local time ---------- */
+  (function(){
+    var P={
+      night:{sk0:'#1b2340',sk1:'#0f1630',sk2:'#2a3560',sun:'#dfe6f5',m1:'#1d2438',m2:'#0c101c',ink:'#f4d58a',sh:'#0c101c',label:'night'},
+      dawn:{sk0:'#f2a99b',sk1:'#8f6aa8',sk2:'#f6c58f',sun:'#fff0c8',m1:'#8a4a4a',m2:'#4a2a30',ink:'#2a1a0e',sh:'#fff0c8',label:'dawn'},
+      day:{sk0:'#f1c36a',sk1:'#e3a53f',sk2:'#f6dc94',sun:'#fff8e0',m1:'#a8542a',m2:'#5a2e14',ink:'#2a1a0e',sh:'#fff0c8',label:'high noon'},
+      golden:{sk0:'#e8a23c',sk1:'#c9701f',sk2:'#dd8a2b',sun:'#f4d58a',m1:'#8c3e18',m2:'#4a210e',ink:'#2a1a0e',sh:'#f4d58a',label:'golden hour'},
+      dusk:{sk0:'#a94a35',sk1:'#6e2c52',sk2:'#a8502f',sun:'#f4b070',m1:'#6a2a20',m2:'#2e1212',ink:'#f4d58a',sh:'#2e1212',label:'dusk'}
+    };
+    var q=(location.search.match(/[?&]sky=(\w+)/)||[])[1],d=new Date(),h=d.getHours()+d.getMinutes()/60;
+    var k=P[q]?q:(h<5||h>=21?'night':h<8?'dawn':h<16?'day':h<19?'golden':'dusk');
+    var p=P[k],r=document.documentElement.style;
+    r.setProperty('--sk0',p.sk0);r.setProperty('--sk1',p.sk1);r.setProperty('--sk2',p.sk2);r.setProperty('--sun',p.sun);
+    r.setProperty('--m1',p.m1);r.setProperty('--m2',p.m2);r.setProperty('--ink',p.ink);r.setProperty('--inksh',p.sh);
+    var l=document.getElementById('sky-label'); if(l)l.textContent='Sky set to your local time: '+p.label+'.';
+  })();
+
+  /* ---------- live bounty from GitHub ---------- */
+  (function(){
+    var KEY='ghBounty2',rew=document.getElementById('reward-n'),stat=document.getElementById('stat-prs'),seen=document.getElementById('last-seen');
+    function ago(t){var s=(Date.now()-new Date(t))/1000;if(s<3600)return Math.max(1,Math.round(s/60))+' minutes ago';if(s<86400)return Math.round(s/3600)+' hours ago';var d=Math.round(s/86400);return d===1?'yesterday':d+' days ago';}
+    var V={PushEvent:'pushing to',PullRequestEvent:'opening a pull request in',IssuesEvent:'filing an issue in',CreateEvent:'building something in',IssueCommentEvent:'commenting in',PullRequestReviewEvent:'reviewing code in',WatchEvent:'starring'};
+    function count(el,n,suffix){
+      if(!el)return; if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=n+suffix;return;}
+      var t0=performance.now();(function f(t){var x=Math.min(1,(t-t0)/900);el.textContent=Math.round(n*(1-Math.pow(1-x,3)))+suffix;if(x<1)requestAnimationFrame(f);})(t0);
+    }
+    function apply(c){
+      if(c.n>0){count(rew,c.n,' MERGED PRs');count(stat,c.n,'');}
+      if(c.last&&seen){seen.textContent='Last seen '+(V[c.last.type]||'lurking around')+' '+c.last.repo+', '+ago(c.last.at)+'. Armed with git blame.';}
+    }
+    try{var c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&Date.now()-c.t<3600000){apply(c);return;}}catch(e){}
+    var api='https://api.github.com/';
+    Promise.all([
+      fetch(api+'search/issues?per_page=1&q='+encodeURIComponent('author:osyniakov type:pr is:merged -user:osyniakov')).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}),
+      fetch(api+'users/osyniakov/events/public?per_page=5').then(function(r){return r.ok?r.json():null;}).catch(function(){return null;})
+    ]).then(function(a){
+      var c={t:Date.now(),n:a[0]&&a[0].total_count||0,last:null},ev=a[1]&&a[1][0];
+      if(ev)c.last={type:ev.type,repo:ev.repo&&ev.repo.name,at:ev.created_at};
+      if(!c.n&&!c.last)return;
+      try{localStorage.setItem(KEY,JSON.stringify(c));}catch(e){}
+      apply(c);
+    });
+  })();
+
+  /* ---------- saloon sign ---------- */
+  (function(){
+    var el=document.getElementById('sign'),b=document.getElementById('sign-next');if(!el)return;
+    var Q=["Pin your dependencies, partner.","This town ain't big enough for two main branches.","Trust no one. Verify checksums.","Never bring a mutable tag to a hash-pinned fight.","Every panic has a stack trace. Follow it.","The meeting could have been a pull request.","Slow is smooth. Smooth is mergeable.","Good code is written. Great code is deleted.","Lead the team. Keep your hands dirty.","If your fuzzer finds nothing, you ain't fuzzing hard enough.","Ship it before sundown.","Weak tokens get hanged. Least privilege only.","Even the Ugly deserves a test suite.","A fast pipeline beats a fast horse."];
+    var i=-1;try{i=parseInt(localStorage.getItem('signIdx'),10);}catch(e){}
+    function show(n){i=n;el.textContent='“'+Q[i]+'”';try{localStorage.setItem('signIdx',i);}catch(e){}}
+    function other(){var n;do{n=Math.floor(Math.random()*Q.length);}while(n===i);return n;}
+    show(other());
+    b.addEventListener('click',function(){show(other());});
+  })();
+
+  /* ---------- ask the sheriff (keyword-powered, no AI, no network) ---------- */
+  (function(){
+    var log=document.getElementById('sh-log'),form=document.getElementById('sh-form'),inp=document.getElementById('sh-input'),chips=document.getElementById('sh-chips');if(!log)return;
+    var L=function(u,t){return '<a href="'+u+'" target="_blank" rel="noopener">'+t+'</a>';};
+    var KB=[
+      {k:['hello','hi ','howdy','hey','greet'],a:"Howdy, stranger. Ask away. Open source, fuzzing, agents, hiring, the kids' games. Sheriff knows the file."},
+      {k:['who','about','introduce','summary','tell me','what does','what do'],a:"Oleksii Syniakov. Engineering Manager in Munich, five years running crews. Still rides out on the side: Quickwit and Tantivy contributions, supply-chain hardening, fuzzers, and products built with AI agents."},
+      {k:['manager','manage','lead','leader','team','people','hiring','grow'],a:"Five years as an Engineering Manager: hiring, growing people and shipping with them. He keeps his hands in the code so he never loses the feel for it."},
+      {k:['open source','open-source','oss','quickwit','tantivy','pull request','pr ','prs','merged','contribut','upstream'],a:"Merged pull requests into projects he doesn't own: 14 in Quickwit, 2 in Tantivy, 2 in Quickwit's Helm charts, plus an older one in Axon. Mostly supply-chain hardening, plus a fix that stopped credentials leaking in debug output. See <a href='#good'>The Good</a>."},
+      {k:['fuzz','panic','crash','bug','harness','cargo-fuzz','clusterfuzz'],a:"He built cargo-fuzz harnesses with ClusterFuzzLite for Tantivy and Quickwit. They found three Tantivy panics in columnar storage, plus a query-grammar panic. All fixed. See <a href='#bad'>The Bad</a>."},
+      {k:['supply','security','pin','sha','scorecard','dependen','token','harden','secure'],a:"Supply-chain hardening: every GitHub Action, Docker image and dependency pinned by hash, least-privilege workflow tokens, and OpenSSF Scorecard across the Quickwit ecosystem. Started with Scorecard findings in Quickwit issues 5937 and 5945."},
+      {k:['agent','ai ','claude','llm','copilot','vibe'],a:"He builds whole products pair-programmed with Claude Code: issue-tracked epics, real-app Playwright tests, and automation driven by GitHub issues. Flagship: Basement Declutter. 150+ commits in ten days."},
+      {k:['basement','declutter','sell','kleinanzeigen'],a:"Basement Declutter: photograph an item, and Claude vision tells you to sell, give away or bin it, with a suggested price. FastAPI, a React PWA, Playwright E2E, deployed on Railway. "+L('https://github.com/osyniakov/sandbox','Repo')+"."},
+      {k:['wiki','karpathy','knowledge','rag','m3sh'],a:"llm-wiki is a private knowledge base an agent maintains from raw sources: label an issue 'ingest' and Claude opens a PR. And there is a weekend RAG demo, "+L('/m3sh.html','m3sh')+"."},
+      {k:['kid','child','toddler','game','play','ipad','deputies','deputy'],a:"He builds toddler games on one canvas with zero dependencies: Play, Shop, Pizza, Car wash and Vet. Take a look at the <a href='#kids'>Kids' Corner</a>."},
+      {k:['contact','reach','email','linkedin','hire','available','talk','cv','resume','salary','rate','job','work with'],a:"Best way to reach the man: "+L('https://www.linkedin.com/in/osyniakov','LinkedIn')+". Code speaks on "+L('https://github.com/osyniakov','GitHub')+". Sheriff don't discuss money, mind."},
+      {k:['munich','where','location','live','germany','city'],a:"Munich territory, Germany."},
+      {k:['stack','tech','skill','language','rust','python','react','java','kotlin','tools'],a:"Recently: Rust (Quickwit, Tantivy), Python and FastAPI, React, Playwright, GitHub Actions, Temporal. Before that, years of JVM: Spring Boot and Axon/CQRS microservices."},
+      {k:['jvm','spring','axon','history','before','career','experience','timeline'],a:"2016 to 2020 were the JVM and event-sourcing years: Spring Boot, Axon/CQRS microservices, React front-ends and OWASP dependency checks. Since 2021, Engineering Manager."},
+      {k:['music','sound','song','score','audio','whistle'],a:"The score is original and synthesized live in your browser. No Morricone was harmed. Tap anywhere to start it."},
+      {k:['duel','draw','reaction','fast'],a:"Think you're quick? Ride up to <a href='#duel'>The Duel</a> and prove it."},
+      {k:['joke','funny','laugh','humor','humour'],a:"A manager, a fuzzer and a sheriff walk into a saloon. The fuzzer panics. Fixed in a point release."},
+      {k:['thanks','thank','cheers','bye','goodbye'],a:"Ride safe, stranger."}
+    ];
+    var FB="Sheriff ain't sure what you mean, stranger. Try: who is he, open source, fuzzing, agents, the kids' games, or how to contact him.";
+    var SUG=['Who is he?','Open source work','Fuzzing','AI agents','Kids’ games','Contact'];
+    function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+    function add(cls,html,text){var d=document.createElement('div');d.className='msg '+cls;if(text!==undefined)d.textContent=text;else d.innerHTML=html;log.appendChild(d);log.scrollTop=log.scrollHeight;return d;}
+    function answer(q){
+      var s=' '+q.toLowerCase()+' ',best=null,bs=0;
+      KB.forEach(function(e){var n=0;e.k.forEach(function(w){if(s.indexOf(w)>-1)n++;});if(n>bs){bs=n;best=e;}});
+      return best?best.a:FB;
+    }
+    function ask(q){
+      q=q.trim();if(!q)return;
+      add('me',null,q);
+      var t=add('bot',null,'…');
+      setTimeout(function(){t.innerHTML=answer(q);log.scrollTop=log.scrollHeight;},380);
+    }
+    add('bot',"Howdy. I'm the sheriff. Ask me about the man, or tap a question below. (Keyword-powered, no AI. Nothing leaves your browser.)");
+    SUG.forEach(function(s){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=s;b.addEventListener('click',function(){ask(s);});chips.appendChild(b);});
+    form.addEventListener('submit',function(e){e.preventDefault();ask(inp.value);inp.value='';inp.focus({preventScroll:true});});
   })();
 })();
 </script>
