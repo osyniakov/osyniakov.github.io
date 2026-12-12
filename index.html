@@ -10,6 +10,14 @@
 <meta property="og:description" content="Engineering leader. Hands-on with search infrastructure, supply-chain security and agent-driven engineering. Wanted: dead or alive-and-shipping.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://osyniakov.github.io/">
+<meta property="og:image" content="https://osyniakov.github.io/assets/og-wanted.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wanted poster: Oleksii Syniakov, dead or alive-and-shipping, reward 18 merged PRs">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Oleksii Syniakov — The Good, the Bad &amp; the Ugly">
+<meta name="twitter:image" content="https://osyniakov.github.io/assets/og-wanted.jpg">
+<script>try{if(!sessionStorage.getItem('introSeen')&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!location.hash)document.documentElement.classList.add('intro')}catch(e){}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1a0e'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='serif' font-size='34' font-weight='700' fill='%23f4d58a'%3EO%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
@@ -44,14 +52,52 @@ html{-webkit-text-size-adjust:100%}
 .bigquote{font-size:20px!important}
 .foot{flex-direction:column;align-items:center;gap:8px!important}
 }
+#intro{display:none;position:fixed;inset:0;z-index:1000;background:#050302;color:#e6d0a0;align-items:center;justify-content:center;flex-direction:column;overflow:hidden;text-align:center}
+html.intro #intro{display:flex}
+html.intro body{overflow:hidden}
+#intro.out{animation:inOut .5s forwards}
+@keyframes inOut{to{opacity:0}}
+.in-strip{position:absolute;left:0;right:0;top:50%;width:100%;aspect-ratio:2.39/1;max-height:70vh;transform:translateY(-50%);overflow:hidden;animation:inStrip 1.5s ease-out forwards}
+@media (max-aspect-ratio:1/1){.in-strip{aspect-ratio:1.5/1}}
+@keyframes inStrip{0%{opacity:0}14%{opacity:1}80%{opacity:1}100%{opacity:0}}
+.in-eyes{position:absolute;inset:0;background:url(/assets/wanted-portrait.jpg) 57% 55%/cover no-repeat;transform-origin:57% 55%;animation:inZoom 1.5s ease-out forwards}
+@keyframes inZoom{from{transform:scale(1)}to{transform:scale(1.2)}}
+.in-vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 35%,rgba(0,0,0,.8) 100%)}
+.in-cap{position:absolute;bottom:12%;font-family:Oswald,sans-serif;letter-spacing:.4em;text-transform:uppercase;font-size:13px;opacity:0;animation:inCap 1.3s .2s forwards}
+@keyframes inCap{0%{opacity:0}30%,70%{opacity:1}100%{opacity:0}}
+.in-card{position:absolute;font-family:Rye,serif;font-size:clamp(48px,14vw,150px);line-height:1;opacity:0;padding:0 16px}
+.in-card.c1{color:#f4d58a;animation:slam .55s 1.5s both}.in-card.c2{color:#e8895a;animation:slam .55s 2.05s both}.in-card.c3{color:#c9a96a;animation:slam .55s 2.6s both}
+@keyframes slam{0%{opacity:0;transform:scale(1.7)}14%{opacity:1;transform:scale(1)}88%{opacity:1}100%{opacity:0}}
+.in-name{position:absolute;opacity:0;padding:0 20px;animation:inName .9s 3.15s both}
+.in-name b{display:block;font-family:Rye,serif;font-weight:400;font-size:clamp(34px,8.5vw,88px);line-height:1.05;color:#f4d58a}
+.in-name span{display:block;margin-top:10px;font-family:Oswald,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:13px}
+@keyframes inName{0%{opacity:0;transform:scale(.94)}100%{opacity:1;transform:scale(1)}}
+#introSkip{position:absolute;right:20px;bottom:20px;min-height:44px;padding:0 18px;background:transparent;color:#f4d58a;border:2px solid #f4d58a;font-family:Oswald,sans-serif;letter-spacing:.2em;text-transform:uppercase;font-size:12px;cursor:pointer}
+.arena{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;min-height:280px;border:4px solid #2a1a0e;background:#2a1a0e;color:#f4d58a;cursor:pointer;font-family:Rye,serif;font-size:clamp(36px,9vw,72px);line-height:1.05;padding:24px;text-align:center;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.arena small{font-family:'Special Elite','Courier New',monospace;font-size:16px;color:#e6d0a0;letter-spacing:0}
+.arena[data-s="wait"]{background:#4a210e}
+.arena[data-s="draw"]{background:#f4d58a;color:#8f2f14;border-color:#8f2f14}
+.arena[data-s="draw"] small{color:#2a1a0e}
+.arena[data-s="early"]{background:#5a1d0e}
+.duel-meta{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:18px;font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.duel-meta b{font-family:Rye,serif;font-weight:400;font-size:24px;letter-spacing:0;color:#8f2f14}
+#duel-share{display:none;margin:16px auto 0;min-height:44px;padding:0 20px;font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;background:#e6d0a0;color:#2a1a0e;border:3px solid #2a1a0e;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.grain,.flick,.scr{animation:none}}
 </style>
 </head>
 <body>
+<div id="intro" role="dialog" aria-modal="true" aria-label="Opening titles">
+<div class="in-strip" aria-hidden="true"><div class="in-eyes"></div><div class="in-vig"></div></div>
+<div class="in-cap" aria-hidden="true">Munich · Present day</div>
+<div class="in-card c1" aria-hidden="true">The Good</div><div class="in-card c2" aria-hidden="true">The Bad</div><div class="in-card c3" aria-hidden="true">The Ugly</div>
+<div class="in-name"><b>Oleksii Syniakov</b><span>Engineering Manager · Munich</span></div>
+<button id="introSkip" type="button">Skip ▸</button>
+</div>
+<div id="site">
 <div style="position:relative;overflow:hidden;background:#e6d0a0;color:#2a1a0e;font-family:'Special Elite','Courier New',monospace">
 <div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:50;mix-blend-mode:multiply"><svg class="grain" width="120%" height="120%" style="position:absolute;left:-10%;top:-10%;opacity:.28"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg></div>
 <!-- ticker -->
-<div style="background:#2a1a0e;color:#e6d0a0;font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.18em;font-size:13px;text-transform:uppercase;padding:6px 20px;display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;align-items:center" class="topbar"><span>Munich Territory · Est. 2016</span><span class="nav" style="display:flex;gap:28px;align-items:center"><a href="#good">The Good</a><a href="#bad">The Bad</a><a href="#ugly">The Ugly</a><a href="#posse">The Jobs</a></span></div>
+<div style="background:#2a1a0e;color:#e6d0a0;font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.18em;font-size:13px;text-transform:uppercase;padding:6px 20px;display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;align-items:center" class="topbar"><span>Munich Territory · Est. 2016</span><span class="nav" style="display:flex;gap:28px;align-items:center"><a href="#good">The Good</a><a href="#bad">The Bad</a><a href="#ugly">The Ugly</a><a href="#duel">The Duel</a><a href="#posse">The Jobs</a></span></div>
 
 <!-- hero: sun-baked desert -->
 <div id="hero" class="flick" style="position:relative;background:#d98a2b;overflow:hidden;border-bottom:6px solid #2a1a0e;cursor:crosshair">
@@ -139,6 +185,14 @@ html{-webkit-text-size-adjust:100%}
 </div>
 </div>
 
+<div id="duel" class="pad sect" style="max-width:1180px;margin:0 auto;padding:56px 40px 64px;border-top:4px double #2a1a0e">
+<div style="text-align:center;margin-bottom:28px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#8f2f14">CHAPTER IV · HIGH NOON</div><h2 class="chh" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;font-size:84px;line-height:1">The Duel</h2><p style="margin:0 auto;max-width:620px;font-size:17px;line-height:1.55">Think you’re quick on the draw? Tap to start, wait for it, then tap the instant you see <b>DRAW!</b> Faster than a code review. Probably.</p></div>
+<div style="max-width:720px;margin:0 auto">
+<button id="duel-btn" class="arena" type="button" data-s="idle"><span id="duel-msg">Tap to start</span><small id="duel-sub">Then wait for it…</small></button>
+<div class="duel-meta"><span>Last: <b id="duel-last">—</b> ms</span><span>Best: <b id="duel-best">—</b> ms</span></div>
+<div style="text-align:center"><button id="duel-share" type="button">Challenge a friend</button></div>
+<div id="duel-live" aria-live="polite" style="position:absolute;left:-9999px"></div>
+</div></div>
 <div style="background:#14100a;color:#e6d0a0;text-align:center;padding:30px 24px;border-top:6px solid #2a1a0e;border-bottom:2px solid #6b5436"><div style="font-family:Oswald,sans-serif;letter-spacing:.5em;font-size:13px;color:#f4d58a">— INTERMISSION —</div><div style="font-family:Rye,serif;font-size:28px;margin-top:8px">Please silence your Slack notifications. This is a saloon.</div></div>
 <!-- THE JOBS -->
 <div id="posse" style="background:#2a1a0e;color:#e6d0a0;border-top:6px solid #8f2f14"><div class="pad" style="max-width:1180px;margin:0 auto;padding:64px 40px">
@@ -152,6 +206,7 @@ html{-webkit-text-size-adjust:100%}
 </div></div>
 <div style="margin-top:56px;padding-top:24px;border-top:2px solid #6b5436;text-align:center"><div style="font-family:Rye,serif;font-size:clamp(34px,10vw,44px);color:#f4d58a;margin-bottom:6px">Adiós, amigo.</div><div style="font-size:15px;font-style:italic;margin-bottom:14px">main is protected. So am I.</div><div class="foot" style="font-size:14px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap"><span>© 2026 Oleksii Syniakov · Munich</span><span>♪ Original synthesized score. No Morricone was harmed.</span><a href="https://www.linkedin.com/in/osyniakov">LinkedIn</a><a href="https://github.com/osyniakov">GitHub</a></div></div>
 </div></div>
+</div>
 </div>
 <script>
 (function(){
@@ -225,6 +280,75 @@ html{-webkit-text-size-adjust:100%}
     h.style.cssText='position:absolute;z-index:4;pointer-events:none;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:radial-gradient(circle,#050302 0 38%,#3a2412 42% 62%,transparent 68%);left:'+x.toFixed(1)+'%;top:'+y.toFixed(1)+'%';
     hero.appendChild(h); holes.push(h); if(holes.length>14)holes.shift().remove();
   });
+
+  /* ---------- opening titles ---------- */
+  (function(){
+    var intro=document.getElementById('intro'),site=document.getElementById('site'),root=document.documentElement;
+    if(!intro)return;
+    if(!root.classList.contains('intro')){intro.remove();return;}
+    site.inert=true; var done=false;
+    function end(){
+      if(done)return; done=true; site.inert=false;
+      try{sessionStorage.setItem('introSeen','1');}catch(e){}
+      intro.classList.add('out');
+      setTimeout(function(){root.classList.remove('intro');intro.remove();},520);
+    }
+    setTimeout(end,4300);
+    intro.addEventListener('click',end);
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')end();});
+    document.getElementById('introSkip').focus({preventScroll:true});
+  })();
+
+  /* ---------- the duel ---------- */
+  (function(){
+    var btn=document.getElementById('duel-btn');if(!btn)return;
+    var msg=document.getElementById('duel-msg'),sub=document.getElementById('duel-sub'),last=document.getElementById('duel-last'),bestEl=document.getElementById('duel-best'),share=document.getElementById('duel-share'),live=document.getElementById('duel-live');
+    var state='idle',timer=null,t0=0,best=null,ignoreClick=false;
+    try{best=parseInt(localStorage.getItem('duelBest'),10)||null;}catch(e){}
+    if(best)bestEl.textContent=best;
+    function set(s,m,u){state=s;btn.setAttribute('data-s',s);msg.textContent=m;sub.textContent=u;live.textContent=m+'. '+u;}
+    function rate(ms){
+      if(ms<200)return 'Fastest gun in Munich. Check your hardware.';
+      if(ms<280)return 'Blondie. The Good. Tap to go again.';
+      if(ms<380)return 'Angel Eyes. Steady hands. Tap to go again.';
+      if(ms<520)return 'Tuco. Loud but alive. Tap to go again.';
+      return 'Slower than a code review. Tap to try again.';
+    }
+    function ding(){
+      if(!ctx||ctx.state!=='running')return;
+      var o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime;
+      o.type='triangle';o.frequency.value=1318;g.gain.setValueAtTime(.35,t);g.gain.exponentialRampToValueAtTime(.0001,t+.6);
+      o.connect(g);g.connect(master);o.start(t);o.stop(t+.65);
+    }
+    function act(){
+      if(state==='idle'||state==='early'||state==='done'){
+        set('wait','Steady…','Wait for it. Don’t touch until it says DRAW!');
+        timer=setTimeout(function(){
+          set('draw','DRAW!','NOW!');
+          requestAnimationFrame(function(){t0=performance.now();});
+          ding(); try{navigator.vibrate&&navigator.vibrate(60);}catch(e){}
+        },1500+Math.random()*3000);
+      } else if(state==='wait'){
+        clearTimeout(timer);
+        set('early','Too early!','You shot your own boot. Tap to try again.');
+      } else if(state==='draw'){
+        var ms=Math.max(1,Math.round(performance.now()-t0));
+        if(ctx&&ctx.state==='running')bang();
+        last.textContent=ms;
+        if(!best||ms<best){best=ms;bestEl.textContent=ms;try{localStorage.setItem('duelBest',ms);}catch(e){}}
+        set('done',ms+' ms',rate(ms));
+        share.style.display='inline-block';
+      }
+    }
+    btn.addEventListener('pointerdown',function(e){if(e.button)return;ignoreClick=true;act();});
+    btn.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();if(!e.repeat){ignoreClick=true;act();}}});
+    btn.addEventListener('click',function(){if(ignoreClick){ignoreClick=false;return;}act();});
+    share.addEventListener('click',function(){
+      var text='I drew in '+best+' ms at the Syniakov saloon. Think you can beat me?',url='https://osyniakov.github.io/#duel';
+      if(navigator.share){navigator.share({text:text,url:url}).catch(function(){});}
+      else if(navigator.clipboard){navigator.clipboard.writeText(text+' '+url).then(function(){share.textContent='Copied!';setTimeout(function(){share.textContent='Challenge a friend';},1800);});}
+    });
+  })();
 })();
 </script>
 </body>
