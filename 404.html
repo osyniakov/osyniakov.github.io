@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>404 — Nothing here but tumbleweeds</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1a0e'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='serif' font-size='34' font-weight='700' fill='%23f4d58a'%3EO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%}
+body{background:#2a1a0e;color:#e6d0a0;font-family:'Special Elite','Courier New',monospace;display:flex;flex-direction:column;min-height:100vh;overflow-x:hidden}
+.sky{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 20px 150px;background:linear-gradient(#c9701f 0 22%,#dd8a2b 22% 40%,#e8a23c 40% 100%);overflow:hidden}
+.sun{position:absolute;right:12%;bottom:110px;width:190px;height:190px;border-radius:50%;background:#f4d58a}
+.ground{position:absolute;left:0;right:0;bottom:0;height:150px;background:#4a210e}
+.mesa{position:absolute;left:0;right:0;bottom:120px;height:110px;background:#8c3e18;clip-path:polygon(0 100%,0 55%,9% 20%,16% 40%,26% 0,34% 36%,42% 22%,50% 60%,62% 10%,72% 45%,84% 5%,92% 40%,100% 18%,100% 100%)}
+.in{position:relative;z-index:2}
+h1{font-family:Rye,serif;font-weight:400;font-size:clamp(90px,24vw,220px);line-height:.9;margin:0;color:#2a1a0e;text-shadow:5px 5px 0 #f4d58a}
+p.l{font-family:Rye,serif;font-size:clamp(24px,5vw,40px);margin:10px 0 6px;color:#2a1a0e}
+.box{display:inline-block;background:#e6d0a0;color:#2a1a0e;border:3px solid #2a1a0e;padding:12px 18px;margin:12px 0 24px;max-width:520px;font-size:17px;line-height:1.5}
+a.btn{display:inline-block;min-height:44px;line-height:44px;padding:0 22px;background:#2a1a0e;color:#f4d58a;border:3px solid #2a1a0e;font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:14px;text-decoration:none}
+a.btn:hover,a.btn:focus-visible{background:#f4d58a;color:#2a1a0e}
+.weed{position:absolute;z-index:3;bottom:78px;left:0;width:84px;height:84px;animation:roll 9s linear infinite}
+.weed svg{width:100%;height:100%;animation:spin 1.6s linear infinite;display:block}
+.weed2{bottom:46px;width:52px;height:52px;animation-duration:13s;animation-delay:-6s}.weed2 svg{animation-duration:1s}
+@keyframes roll{from{transform:translateX(-120px)}to{transform:translateX(calc(100vw + 120px))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hop{animation:hop .9s ease-in-out infinite alternate}
+@keyframes hop{to{transform:translateY(-14px)}}
+.f{background:#14100a;padding:16px 20px;font-size:14px;text-align:center}
+.f a{color:#f4d58a}
+@media (prefers-reduced-motion:reduce){.weed,.weed svg,.hop{animation:none}.weed{left:30%}.weed2{left:62%}}
+</style>
+</head>
+<body>
+<main class="sky">
+<div class="sun" aria-hidden="true"></div>
+<div class="mesa" aria-hidden="true"></div>
+<div class="ground" aria-hidden="true"></div>
+<div class="in">
+<h1>404</h1>
+<p class="l">Nothing here but tumbleweeds.</p>
+<div class="box">Whatever you rode out here to find has moved on, or never existed. Even the sheriff checked twice.</div><br>
+<a class="btn" href="/">Ride back to town ↩</a>
+</div>
+<div class="weed" aria-hidden="true"><div class="hop"><svg viewBox="0 0 100 100" fill="none" stroke="#e0bf80" stroke-width="3" stroke-linecap="round"><circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="30"/><circle cx="50" cy="50" r="16"/><path d="M6 50C30 20 70 80 94 50M50 6C20 30 80 70 50 94M17 17L83 83M83 17L17 83M50 6V94M6 50H94"/></svg></div></div>
+<div class="weed weed2" aria-hidden="true"><div class="hop"><svg viewBox="0 0 100 100" fill="none" stroke="#b8935a" stroke-width="4" stroke-linecap="round"><circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="26"/><path d="M6 50C30 20 70 80 94 50M50 6C20 30 80 70 50 94M17 17L83 83M83 17L17 83"/></svg></div></div>
+</main>
+<div class="f">Oleksii Syniakov · <a href="/">The Good, the Bad &amp; the Ugly</a></div>
+</body>
+</html>
