@@ -3,442 +3,218 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oleksii Syniakov</title>
-<meta name="description" content="Oleksii Syniakov — engineering leader in Munich with five years as an Engineering Manager. Hands-on open-source contributions to Quickwit and Tantivy, supply-chain security, fuzzing, and agent-driven side projects.">
-<meta property="og:title" content="Oleksii Syniakov">
-<meta property="og:description" content="Engineering leader. Hands-on with search infrastructure, supply-chain security and agent-driven engineering.">
+<title>Oleksii Syniakov — The Good, the Bad &amp; the Ugly</title>
+<meta name="description" content="Oleksii Syniakov — engineering leader in Munich with five years as an Engineering Manager. Hands-on open-source contributions to Quickwit and Tantivy, supply-chain security, fuzzing and agent-driven engineering.">
+<meta name="theme-color" content="#2a1a0e">
+<meta property="og:title" content="Oleksii Syniakov — The Good, the Bad &amp; the Ugly">
+<meta property="og:description" content="Engineering leader. Hands-on with search infrastructure, supply-chain security and agent-driven engineering. Wanted: dead or alive-and-shipping.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://osyniakov.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121212'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%23ffb547'%3EOS%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1a0e'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='serif' font-size='34' font-weight='700' fill='%23f4d58a'%3EO%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #f7f5f0;
-    --surface: #ffffff;
-    --text: #17150f;
-    --muted: #5f5a4f;
-    --line: #e3ded2;
-    --accent: #c46a00;
-    --accent-soft: #fbe9d0;
-    --ok: #1d7a46;
-    --ok-soft: #dcf1e4;
-    --lab: #5b4bc4;
-    --lab-soft: #e8e5fb;
-    --lock: #7a6f5c;
-    --lock-soft: #eee9df;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #0f0f0e;
-      --surface: #181816;
-      --text: #f2efe8;
-      --muted: #a39d90;
-      --line: #2b2a26;
-      --accent: #ffb547;
-      --accent-soft: #3a2a12;
-      --ok: #6fd69b;
-      --ok-soft: #13301f;
-      --lab: #a99cff;
-      --lab-soft: #262040;
-      --lock: #bfb5a3;
-      --lock-soft: #2a2823;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #0f0f0e;
-    --surface: #181816;
-    --text: #f2efe8;
-    --muted: #a39d90;
-    --line: #2b2a26;
-    --accent: #ffb547;
-    --accent-soft: #3a2a12;
-    --ok: #6fd69b;
-    --ok-soft: #13301f;
-    --lab: #a99cff;
-    --lab-soft: #262040;
-    --lock: #bfb5a3;
-    --lock-soft: #2a2823;
-  }
-
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
-  }
-  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
-  a:hover { color: var(--accent); }
-  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
-
-  /* ---------- hero ---------- */
-  header.hero { padding: 72px 0 48px; border-bottom: 1px solid var(--line); }
-  .prompt { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
-  .prompt b { color: var(--accent); font-weight: 600; }
-  h1 {
-    font-size: clamp(44px, 9vw, 88px);
-    line-height: 0.95;
-    letter-spacing: -0.035em;
-    font-weight: 800;
-    margin: 0 0 22px;
-  }
-  h1 span { color: var(--accent); }
-  .lede { font-size: clamp(18px, 2.4vw, 22px); color: var(--muted); max-width: 720px; margin: 0 0 28px; }
-  .lede strong { color: var(--text); font-weight: 600; }
-  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 10px 16px; border-radius: 10px;
-    border: 1px solid var(--line); background: var(--surface);
-    text-decoration: none; font-weight: 500; font-size: 15px;
-    transition: border-color .15s, transform .15s;
-  }
-  .btn:hover { border-color: var(--accent); color: var(--text); transform: translateY(-1px); }
-  .btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
-  .btn.primary:hover { color: var(--bg); background: var(--accent); border-color: var(--accent); }
-  .btn svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
-
-  .facts {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
-    margin: 40px 0 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
-    background: var(--surface);
-  }
-  .fact { padding: 18px 20px; border-right: 1px solid var(--line); }
-  .fact:last-child { border-right: 0; }
-  .fact .n { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
-  .fact .l { font-size: 13px; color: var(--muted); }
-
-  /* ---------- sections ---------- */
-  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
-  section:last-of-type { border-bottom: 0; }
-  .eyebrow { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
-  h2 { font-size: clamp(26px, 4vw, 34px); letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 12px; }
-  .intro { color: var(--muted); max-width: 720px; margin: 0 0 28px; }
-
-  .themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-  .theme { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
-  .theme h3 { font-size: 17px; margin: 0 0 6px; }
-  .theme p { margin: 0; color: var(--muted); font-size: 15px; }
-
-  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-  .card {
-    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
-    padding: 22px; display: flex; flex-direction: column; gap: 10px;
-  }
-  .card.feature { grid-column: 1 / -1; }
-  .card h3 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
-  .card h3 a { text-decoration: none; }
-  .card p { margin: 0; color: var(--muted); }
-  .card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
-  .card ul li { margin: 2px 0; }
-  .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-  .tag {
-    font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px;
-    padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted);
-  }
-  .badge { font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px; }
-  .badge.merged { background: var(--ok-soft); color: var(--ok); }
-  .badge.lab { background: var(--lab-soft); color: var(--lab); }
-  .badge.private { background: var(--lock-soft); color: var(--lock); }
-  .badge.live { background: var(--accent-soft); color: var(--accent); }
-  .date { font-size: 13px; color: var(--muted); margin-left: auto; }
-
-  /* ---------- contributions list ---------- */
-  .repo-group { margin: 0 0 28px; }
-  .repo-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin: 0 0 10px; }
-  .repo-head h3 { font-size: 20px; margin: 0; }
-  .repo-head p { margin: 0; color: var(--muted); font-size: 15px; }
-  .prs { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface); }
-  .prs li { display: grid; grid-template-columns: 92px 1fr auto; gap: 14px; align-items: baseline; padding: 11px 16px; border-top: 1px solid var(--line); }
-  .prs li:first-child { border-top: 0; }
-  .prs .num { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: var(--accent); text-decoration: none; }
-  .prs .num:hover { text-decoration: underline; }
-  .prs .t { font-size: 15px; }
-  .prs .d { font-size: 13px; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
-
-  /* ---------- timeline ---------- */
-  .timeline { list-style: none; margin: 0; padding: 0; position: relative; }
-  .timeline::before { content: ''; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
-  .timeline li { position: relative; padding: 0 0 22px 32px; }
-  .timeline li::before {
-    content: ''; position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%;
-    background: var(--bg); border: 3px solid var(--accent);
-  }
-  .timeline .when { font-size: 13px; color: var(--muted); }
-  .timeline .what { font-weight: 600; }
-  .timeline p { margin: 2px 0 0; color: var(--muted); font-size: 15px; }
-
-  footer { padding: 36px 0 56px; color: var(--muted); font-size: 14px; }
-  footer .row { display: flex; flex-wrap: wrap; gap: 12px 20px; justify-content: space-between; }
-
-  .theme-toggle {
-    position: fixed; top: 14px; right: 14px; z-index: 5;
-    width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line);
-    background: var(--surface); color: var(--text); cursor: pointer; font-size: 16px;
-  }
-
-  @media (max-width: 760px) {
-    header.hero { padding: 56px 0 36px; }
-    .facts { grid-template-columns: repeat(2, 1fr); }
-    .fact:nth-child(2) { border-right: 0; }
-    .fact:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
-    .themes, .cards { grid-template-columns: 1fr; }
-    .prs li { grid-template-columns: 1fr auto; gap: 2px 12px; }
-    .prs .num { grid-column: 1; }
-    .prs .d { grid-column: 2; grid-row: 1; }
-    .prs .t { grid-column: 1 / -1; }
-    section { padding: 44px 0; }
-  }
+body{margin:0;background:#e6d0a0}
+a{color:inherit}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(3%,3%)}}
+@keyframes flick{0%,100%{opacity:1}50%{opacity:.965}52%{opacity:1}80%{opacity:.98}}
+@keyframes scratch{0%{transform:translateX(0);opacity:0}10%{opacity:.5}50%{opacity:.25}100%{transform:translateX(900px);opacity:0}}
+.grain{animation:grain .5s steps(5) infinite}
+.flick{animation:flick 2.4s steps(1) infinite}
+.scr{animation:scratch 5s linear infinite}
+button:focus-visible{outline:3px solid #8f2f14;outline-offset:3px}
+html{-webkit-text-size-adjust:100%}
+.h1{font-size:clamp(42px,12.5vw,88px)!important}
+.chh{font-size:clamp(44px,12.5vw,84px)!important}
+.jh{font-size:clamp(34px,9.5vw,64px)!important}
+.nav a{display:inline-block;padding:12px 2px}
+@media (max-width:900px){
+.hero-grid{grid-template-columns:minmax(0,1fr)!important;gap:40px!important;padding:78px 20px 84px!important}
+.pad{padding-left:20px!important;padding-right:20px!important}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px 12px!important}
+.sn{font-size:38px!important}
+.row3,.row2,.jobs{grid-template-columns:minmax(0,1fr)!important}
+.pr{grid-template-columns:minmax(0,1fr) auto!important;gap:2px 12px!important}
+.pr span:nth-child(2){grid-column:1/-1;grid-row:2}
+.pr span:last-child{text-align:right!important}
+.topbar{justify-content:center!important;text-align:center}
+.nav{gap:14px!important;justify-content:center;flex-wrap:wrap}
+.poster{transform:rotate(1.2deg)!important;box-shadow:6px 8px 0 rgba(42,26,14,.45)!important}
+.sect{padding-top:44px!important;padding-bottom:36px!important}
+.bigquote{font-size:20px!important}
+.foot{flex-direction:column;align-items:center;gap:8px!important}
+}
+@media (prefers-reduced-motion:reduce){.grain,.flick,.scr{animation:none}}
 </style>
 </head>
 <body>
+<div style="position:relative;overflow:hidden;background:#e6d0a0;color:#2a1a0e;font-family:'Special Elite','Courier New',monospace">
+<div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:50;mix-blend-mode:multiply"><svg class="grain" width="120%" height="120%" style="position:absolute;left:-10%;top:-10%;opacity:.28"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg></div>
+<!-- ticker -->
+<div style="background:#2a1a0e;color:#e6d0a0;font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.18em;font-size:13px;text-transform:uppercase;padding:6px 20px;display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;align-items:center" class="topbar"><span>Munich Territory · Est. 2016</span><span class="nav" style="display:flex;gap:28px;align-items:center"><a href="#good">The Good</a><a href="#bad">The Bad</a><a href="#ugly">The Ugly</a><a href="#posse">The Jobs</a></span></div>
 
-<button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">◐</button>
+<!-- hero: sun-baked desert -->
+<div id="hero" class="flick" style="position:relative;background:#d98a2b;overflow:hidden;border-bottom:6px solid #2a1a0e;cursor:crosshair">
+<svg aria-hidden="true" viewBox="0 0 1280 520" preserveAspectRatio="xMidYMax slice" style="position:absolute;inset:0;width:100%;height:100%">
+<rect width="1280" height="520" fill="#e8a23c"/>
+<rect y="0" width="1280" height="170" fill="#c9701f"/>
+<rect y="170" width="1280" height="120" fill="#dd8a2b"/>
+<circle cx="980" cy="250" r="120" fill="#f4d58a"/>
+<path d="M0 520V400L120 340 200 370 330 300 430 360 520 330 620 400 760 330 880 380 1010 310 1120 370 1280 330V520Z" fill="#8c3e18"/>
+<path d="M0 520V450L180 420 360 460 560 430 800 465 1040 435 1280 460V520Z" fill="#4a210e"/>
+<g fill="#2a1a0e"><path d="M170 520v-120h-18v-40h8v28h10v-60h16v90h10v-30h8v32h-10v100z"/><path d="M1130 520v-150h-16v-40h8v28h8v-50h16v80h10v-24h8v30h-10v126z"/></g>
+</svg>
+<button id="shoot" type="button" aria-label="Fire a shot at the poster (sound effect, adds a bullet hole)" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;border:0;background:transparent;cursor:crosshair;z-index:1"></button>
+<div aria-hidden="true" style="position:absolute;left:0;right:0;top:0;height:34px;background:#14100a;z-index:3"><div style="height:14px;margin-top:10px;background:repeating-linear-gradient(90deg,#e6d0a0 0 16px,transparent 16px 36px);background-size:36px 14px;opacity:.9"></div></div>
+<div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:34px;background:#14100a;z-index:3"><div style="height:14px;margin-top:10px;background:repeating-linear-gradient(90deg,#e6d0a0 0 16px,transparent 16px 36px);background-size:36px 14px;opacity:.9"></div></div>
+<div aria-hidden="true" style="position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(20,10,2,.55) 100%)"></div>
+<div aria-hidden="true" class="scr" style="position:absolute;left:0;top:34px;bottom:34px;width:2px;background:#f4e6c0;z-index:2;pointer-events:none"></div>
+<div aria-hidden="true" class="scr" style="position:absolute;left:300px;top:34px;bottom:34px;width:1px;background:#f4e6c0;z-index:2;pointer-events:none;animation-delay:2.4s"></div>
 
-<header class="hero">
-  <div class="wrap">
-    <p class="prompt mono"><b>~/osyniakov</b> $ whoami</p>
-    <h1>Oleksii<br>Syniakov<span>.</span></h1>
-    <p class="lede">
-      <strong>Engineering leader</strong> in Munich, with five years as an
-      <strong>Engineering Manager</strong> building and growing teams. I stay hands-on: I contribute to the
-      <strong>Quickwit</strong> and <strong>Tantivy</strong> search engines, harden open-source
-      <strong>supply chains</strong>, break parsers with <strong>fuzzers</strong>, and build small
-      products end-to-end with <strong>AI coding agents</strong>.
-    </p>
-    <ul class="links">
-      <li><a class="btn primary" href="https://www.linkedin.com/in/osyniakov" rel="me noopener" target="_blank">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-        LinkedIn</a></li>
-      <li><a class="btn" href="https://github.com/osyniakov" rel="me noopener" target="_blank">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
-        GitHub</a></li>
-      <li><a class="btn" href="#contributions">Open-source work</a></li>
-      <li><a class="btn" href="#projects">Projects &amp; experiments</a></li>
-    </ul>
+<div class="hero-grid" style="position:relative;z-index:2;pointer-events:none;max-width:1180px;margin:0 auto;padding:98px 40px 106px;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:56px;align-items:center">
+<div>
+<div style="font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.3em;text-transform:uppercase;font-size:14px;color:#2a1a0e;margin-bottom:16px">A film by nobody · starring one engineering manager</div>
+<h1 class="h1" style="margin:0;font-family:Rye,serif;font-weight:400;font-size:88px;line-height:.98;color:#2a1a0e;text-shadow:3px 3px 0 #f4d58a">Oleksii<br>Syniakov</h1>
+<p style="margin:24px 0 28px;font-size:20px;line-height:1.55;color:#2a1a0e;max-width:560px;background:#e6d0a0;padding:14px 18px;border:3px solid #2a1a0e">Five years running engineering crews. Still rides out on the side to fix bugs in Quickwit and Tantivy, lock down supply chains, and fuzz parsers until they confess.</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;pointer-events:auto"><a href="https://www.linkedin.com/in/osyniakov" style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 22px;background:#2a1a0e;color:#e6d0a0;text-decoration:none;border:3px solid #2a1a0e">Hire the man ↗</a><a href="https://github.com/osyniakov" style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 22px;background:#e6d0a0;color:#2a1a0e;text-decoration:none;border:3px solid #2a1a0e">GitHub ↗</a></div>
+<p style="margin:26px 0 0;font-size:16px;line-height:1.55;font-style:italic;max-width:560px;background:#e6d0a0;padding:12px 16px;border:3px solid #2a1a0e;pointer-events:auto">“You see, in this world there’s two kinds of engineers, my friend: those who pin their dependencies, and those who get pwned. <b>You pin.</b>”</p>
+<p style="margin:14px 0 0;font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#f4d58a;background:#2a1a0e;display:inline-block;padding:6px 12px">Tip: click anywhere in the desert. Fire a shot, start the score.</p>
+</div>
+<!-- wanted poster -->
+<div class="poster" style="transform:rotate(2deg);background:#efdcae;border:4px solid #2a1a0e;outline:2px solid #2a1a0e;outline-offset:5px;padding:28px 26px;text-align:center;box-shadow:10px 12px 0 rgba(42,26,14,.45)">
+<div style="font-family:Rye,serif;font-size:60px;line-height:1;color:#8f2f14">WANTED</div>
+<div style="font-family:Oswald,sans-serif;letter-spacing:.3em;font-size:13px;font-weight:700;margin:6px 0 14px">DEAD OR ALIVE-AND-SHIPPING</div>
+<div style="height:150px;border:3px solid #2a1a0e;background:#c9a96a;display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#2a1a0e;text-transform:uppercase" data-picture-slot>Portrait photo</div>
+<div style="font-family:Rye,serif;font-size:26px;margin:14px 0 4px">O. SYNIAKOV</div>
+<div style="font-size:14px;line-height:1.5">For crimes against untested code, unpinned dependencies and slow pull requests.</div>
+<div style="font-size:13px;line-height:1.5;margin-top:8px;font-style:italic">Last seen pinning a SHA near you. Approach with a clean rebase. Armed with <code style="font-family:inherit">git blame</code>.</div>
+<div style="margin-top:14px;border-top:3px double #2a1a0e;padding-top:12px"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;font-weight:700">REWARD</div><div style="font-family:Rye,serif;font-size:34px;color:#8f2f14;line-height:1.1">18 MERGED PRs</div></div>
+</div>
+</div>
+</div>
 
-    <div class="facts" role="list">
-      <div class="fact" role="listitem"><div class="n">18</div><div class="l">PRs merged upstream</div></div>
-      <div class="fact" role="listitem"><div class="n">5 yrs</div><div class="l">as Engineering Manager</div></div>
-      <div class="fact" role="listitem"><div class="n">3</div><div class="l">Tantivy panics fixed after fuzzing</div></div>
-      <div class="fact" role="listitem"><div class="n">150+</div><div class="l">agent-driven commits, Aug 2026</div></div>
-    </div>
-  </div>
-</header>
+<!-- stats -->
+<div style="background:#2a1a0e;color:#e6d0a0"><div class="pad stats" style="max-width:1180px;margin:0 auto;padding:28px 40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;text-align:center">
+<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">18</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">PRs merged upstream</div></div>
+<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">5 yrs</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">as Engineering Manager</div></div>
+<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">3</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">panics caught by fuzzing</div></div>
+<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">150+</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">agent commits, Aug 2026</div></div>
+</div>
+<div style="text-align:center;padding:0 24px 18px;font-size:13px;font-style:italic;color:#d8c490">* No stand-ups were harmed in the making of these numbers.</div></div>
 
-<main>
+<div class="pad" style="max-width:1180px;margin:0 auto;padding:0 40px">
+<!-- THE GOOD -->
+<div class="sect" id="good" style="padding:72px 0 48px">
+<div style="text-align:center;margin-bottom:32px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#8f2f14">CHAPTER I</div><h2 class="chh" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;font-size:84px;line-height:1">The Good</h2><p style="margin:0 auto;max-width:620px;font-size:17px;line-height:1.55">Pull requests merged into towns I don’t own. Mostly sheriff’s paperwork: pinning, permissions and Scorecard. Nobody was reviewed at gunpoint.</p></div>
+<div style="border:4px solid #2a1a0e;background:#efdcae">
+<div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/quickwit/pull/6191" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #6191 ↗</a></span><span>Redact sensitive credentials in the developer API debug output</span><span style="text-align:right;font-size:14px">Mar 2026</span></div>
+<div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/tantivy/pull/2909" target="_blank" rel="noopener" style="text-decoration:none">TANTIVY #2909 ↗</a></span><span>Add OpenSSF Scorecard workflow</span><span style="text-align:right;font-size:14px">Apr 2026</span></div>
+<div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/tantivy/pull/2896" target="_blank" rel="noopener" style="text-decoration:none">TANTIVY #2896 ↗</a></span><span>Pin Actions to commit SHAs, restrict token permissions</span><span style="text-align:right;font-size:14px">Mar 2026</span></div>
+<div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/quickwit/pull/5969" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #5969 ↗</a></span><span>Add OpenSSF Scorecard workflow</span><span style="text-align:right;font-size:14px">Nov 2025</span></div>
+<div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/quickwit/pull/5944" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #5944 ↗</a></span><span>Pin GitHub Action dependencies to commit SHAs</span><span style="text-align:right;font-size:14px">Oct 2025</span></div>
+</div>
+<p style="margin:14px 0 0;text-align:center;font-size:15px">Thirteen more on file at <a href="https://github.com/quickwit-oss/quickwit" style="color:#8f2f14">quickwit-oss/quickwit</a> and the Helm charts.</p>
+<p class="bigquote" style="margin:10px 0 0;text-align:center;font-size:16px;font-style:italic">“When you have to merge, merge. Don’t comment.” — every maintainer, eventually</p>
+</div>
 
-<section id="focus">
-  <div class="wrap">
-    <p class="eyebrow mono">// what I'm working on</p>
-    <h2>Three threads run through my recent work</h2>
-    <p class="intro">A summary of the last twelve months of commits, PRs and experiments across my public and private repositories.</p>
-    <div class="themes">
-      <div class="theme">
-        <h3>🔒 Supply-chain security</h3>
-        <p>Pinning every GitHub Action, Docker image and Python/JS dependency by hash, least-privilege workflow tokens, and OpenSSF Scorecard across the Quickwit ecosystem.</p>
-      </div>
-      <div class="theme">
-        <h3>🧪 Fuzzing search engines</h3>
-        <p>cargo-fuzz harnesses with ClusterFuzzLite CI for Tantivy and Quickwit, seed corpora, and fixes for the panics they uncover in query parsing and columnar storage.</p>
-      </div>
-      <div class="theme">
-        <h3>🤖 Agentic engineering</h3>
-        <p>Shipping full products with Claude Code: issue-tracked epics, real-app Playwright E2E, GitHub-issue-driven automation, and an LLM-maintained knowledge base.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- THE BAD -->
+<div class="sect" id="bad" style="padding:48px 0;border-top:4px double #2a1a0e">
+<div style="text-align:center;margin-bottom:32px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#8f2f14">CHAPTER II</div><h2 class="chh" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;font-size:84px;line-height:1">The Bad</h2><p style="margin:0 auto;max-width:620px;font-size:17px;line-height:1.55">The outlaws I tracked down: panics, leaks and bad input, caught before they hit production. Wanted: <code style="font-family:inherit">panic!()</code>. Reward: a green CI.</p></div>
+<div class="row3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
+<div style="border:4px solid #2a1a0e;padding:26px;background:#2a1a0e;color:#e6d0a0"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#f4d58a">TANTIVY · RUST</div><div style="font-family:Rye,serif;font-size:28px;margin:8px 0 10px;line-height:1.15">Three panics in the columnar saloon</div><div style="font-size:15px;line-height:1.6">cargo-fuzz harnesses with ClusterFuzzLite on every PR found them; stats and compact-space reads are now bounds-checked.</div></div>
+<div style="border:4px solid #2a1a0e;padding:26px;background:#2a1a0e;color:#e6d0a0"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#f4d58a">QUICKWIT · SECURITY</div><div style="font-family:Rye,serif;font-size:28px;margin:8px 0 10px;line-height:1.15">Credentials caught leaking</div><div style="font-size:15px;line-height:1.6">The developer API debug output was spilling secrets. Redacted, merged upstream. Loose lips sink ships; loose logs sink startups.</div></div>
+<div style="border:4px solid #2a1a0e;padding:26px;background:#2a1a0e;color:#e6d0a0"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#f4d58a">TANTIVY · QUERY PARSER</div><div style="font-family:Rye,serif;font-size:28px;margin:8px 0 10px;line-height:1.15">One bare “*:” brought it down</div><div style="font-size:15px;line-height:1.6">An Exists query panicked on bare input. Now it checks the field exists first. Even a lone asterisk can ruin your day.</div></div>
+</div>
+</div>
 
-<section id="contributions">
-  <div class="wrap">
-    <p class="eyebrow mono">// merged upstream</p>
-    <h2>Open-source contributions</h2>
-    <p class="intro">Pull requests merged into projects I don't own. Most of it started with the OpenSSF Scorecard findings in quickwit-oss/quickwit#5937 and #5945 and spread across the organisation.</p>
+<!-- THE UGLY -->
+<div class="sect" id="ugly" style="padding:48px 0 56px;border-top:4px double #2a1a0e">
+<div style="text-align:center;margin-bottom:32px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#8f2f14">CHAPTER III</div><h2 class="chh" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;font-size:84px;line-height:1">The Ugly</h2><p style="margin:0 auto;max-width:620px;font-size:17px;line-height:1.55">Work in progress on my forks. Rough, unmerged and honest. Status: it works on my fork.</p></div>
+<div class="row2" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px">
+<div style="border:3px dashed #2a1a0e;padding:24px"><div style="font-family:Rye,serif;font-size:26px;margin-bottom:8px">Quickwit × StarRocks</div><div style="font-size:15px;line-height:1.6">An end-to-end harness running StarRocks’ Elasticsearch connector against Quickwit, with a gap report checked against a live build of main.</div></div>
+<div style="border:3px dashed #2a1a0e;padding:24px"><div style="font-family:Rye,serif;font-size:26px;margin-bottom:8px">Elasticsearch compatibility</div><div style="font-size:15px;line-height:1.6">Made <span style="background:#2a1a0e;color:#e6d0a0;padding:0 6px">DELETE /_search/scroll</span> reachable, with regression tests.</div></div>
+<div style="border:3px dashed #2a1a0e;padding:24px"><div style="font-family:Rye,serif;font-size:26px;margin-bottom:8px">Fuzzing Quickwit’s public API</div><div style="font-size:15px;line-height:1.6">Fuzz targets with measured execution counts. Found a query-grammar panic; clamped OTLP span durations that end before they start.</div></div>
+<div style="border:3px dashed #2a1a0e;padding:24px"><div style="font-family:Rye,serif;font-size:26px;margin-bottom:8px">Architecture for agents</div><div style="font-size:15px;line-height:1.6">Layered Quickwit docs as LikeC4 diagrams, so AI coding agents can find their way around. Even the robots need a map in this town.</div></div>
+</div>
+</div>
+</div>
 
-    <div class="repo-group">
-      <div class="repo-head">
-        <h3><a href="https://github.com/quickwit-oss/quickwit" target="_blank" rel="noopener">quickwit-oss/quickwit</a></h3>
-        <p>Cloud-native search engine for logs and traces (Rust)</p>
-        <span class="badge merged">14 merged</span>
-      </div>
-      <ul class="prs">
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/6202" target="_blank" rel="noopener">#6202</a><span class="t">Improve cluster-sizing docs for control plane, metastore and janitor</span><span class="d">Mar 2026</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/6191" target="_blank" rel="noopener">#6191</a><span class="t">Redact sensitive credentials in the developer API debug output</span><span class="d">Mar 2026</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5975" target="_blank" rel="noopener">#5975</a><span class="t">Drop unused cbench workflow</span><span class="d">Nov 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5974" target="_blank" rel="noopener">#5974</a><span class="t">Explicitly pass the required Rust toolchain to the action</span><span class="d">Nov 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5969" target="_blank" rel="noopener">#5969</a><span class="t">Add OpenSSF Scorecard workflow</span><span class="d">Nov 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5967" target="_blank" rel="noopener">#5967</a><span class="t">Use the standard action to install Rust</span><span class="d">Nov 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5965" target="_blank" rel="noopener">#5965</a><span class="t">Pin pipenv and its dependencies by hash in workflows</span><span class="d">Nov 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5956" target="_blank" rel="noopener">#5956</a><span class="t">Delete obsolete workflow</span><span class="d">Oct 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5949" target="_blank" rel="noopener">#5949</a><span class="t">Pin Python packages in workflows</span><span class="d">Oct 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5946" target="_blank" rel="noopener">#5946</a><span class="t">Least-privilege token permissions in workflows</span><span class="d">Oct 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5944" target="_blank" rel="noopener">#5944</a><span class="t">Pin GitHub Action dependencies to commit SHAs</span><span class="d">Oct 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5943" target="_blank" rel="noopener">#5943</a><span class="t">Pin remaining Docker container images</span><span class="d">Oct 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5939" target="_blank" rel="noopener">#5939</a><span class="t">Pin Docker images for the production build</span><span class="d">Oct 2025</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/quickwit/pull/5938" target="_blank" rel="noopener">#5938</a><span class="t">Pin UI dependencies to exact versions</span><span class="d">Oct 2025</span></li>
-      </ul>
-    </div>
-
-    <div class="repo-group">
-      <div class="repo-head">
-        <h3><a href="https://github.com/quickwit-oss/tantivy" target="_blank" rel="noopener">quickwit-oss/tantivy</a></h3>
-        <p>Full-text search engine library, the Rust answer to Lucene</p>
-        <span class="badge merged">2 merged</span>
-      </div>
-      <ul class="prs">
-        <li><a class="num" href="https://github.com/quickwit-oss/tantivy/pull/2909" target="_blank" rel="noopener">#2909</a><span class="t">Add OpenSSF Scorecard workflow</span><span class="d">Apr 2026</span></li>
-        <li><a class="num" href="https://github.com/quickwit-oss/tantivy/pull/2896" target="_blank" rel="noopener">#2896</a><span class="t">Pin GitHub Actions to full commit SHAs and restrict token permissions</span><span class="d">Apr 2026</span></li>
-      </ul>
-    </div>
-
-    <div class="repo-group">
-      <div class="repo-head">
-        <h3>Quickwit Helm charts</h3>
-        <p>Kubernetes deployment charts for Quickwit</p>
-        <span class="badge merged">2 merged</span>
-      </div>
-      <ul class="prs">
-        <li><a class="num" href="https://github.com/osyniakov/quickwit-helm-charts/commit/653b17f" target="_blank" rel="noopener">#144</a><span class="t">Enable Dependabot</span><span class="d">Nov 2025</span></li>
-        <li><a class="num" href="https://github.com/osyniakov/quickwit-helm-charts/commit/dbb3f96" target="_blank" rel="noopener">#143</a><span class="t">Apply security best practices to workflows</span><span class="d">Oct 2025</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="lab">
-  <div class="wrap">
-    <p class="eyebrow mono">// in the lab</p>
-    <h2>Current experiments on my forks</h2>
-    <p class="intro">Work in progress that hasn't gone upstream yet: fuzzing, compatibility testing, and architecture docs for agents.</p>
-    <div class="cards">
-      <article class="card">
-        <div class="meta"><span class="badge lab">experiment</span><span class="tag">rust</span><span class="tag">cargo-fuzz</span><span class="date">Sep 2026</span></div>
-        <h3><a href="https://github.com/osyniakov/tantivy/tree/claude/fuzz-open-findings" target="_blank" rel="noopener">Fuzzing Tantivy</a></h3>
-        <p>cargo-fuzz harness with ClusterFuzzLite CI on every PR, a seed corpus for the container-format targets, and fixes for three panics the new targets found. Columnar stats and compact-space reads are now bounds-checked.</p>
-      </article>
-      <article class="card">
-        <div class="meta"><span class="badge lab">experiment</span><span class="tag">rust</span><span class="tag">ClusterFuzzLite</span><span class="date">Sep 2026</span></div>
-        <h3><a href="https://github.com/osyniakov/quickwit/tree/claude/fork-upstream-sync-f19f1e" target="_blank" rel="noopener">Public-API fuzz targets for Quickwit</a></h3>
-        <p>Fuzz targets with measured execution counts. Found a query-grammar panic, fixed by bumping Tantivy, and clamped OTLP span durations when a span ends before it starts.</p>
-      </article>
-      <article class="card">
-        <div class="meta"><span class="badge lab">fix</span><span class="tag">es-compat</span><span class="date">Sep 2026</span></div>
-        <h3><a href="https://github.com/osyniakov/quickwit/tree/claude/fix-es-delete-scroll-routing" target="_blank" rel="noopener">Elasticsearch API compatibility</a></h3>
-        <p>Made <code class="mono">DELETE /_search/scroll</code> reachable, with regression tests, and investigated support for <code class="mono">missing: _first</code> in ES sort.</p>
-      </article>
-      <article class="card">
-        <div class="meta"><span class="badge lab">e2e</span><span class="tag">starrocks</span><span class="date">Apr–Sep 2026</span></div>
-        <h3><a href="https://github.com/osyniakov/quickwit/tree/claude/branch-sync-validate-u9aipu" target="_blank" rel="noopener">Quickwit × StarRocks</a></h3>
-        <p>An end-to-end harness that runs StarRocks' Elasticsearch connector against Quickwit, plus a gap report I verified live against a binary built from main.</p>
-      </article>
-      <article class="card">
-        <div class="meta"><span class="badge lab">fix</span><span class="tag">query-parser</span><span class="date">Apr 2026</span></div>
-        <h3><a href="https://github.com/osyniakov/tantivy/tree/claude/fix-exist-query-panic-99K7x" target="_blank" rel="noopener">Exists-query panic in Tantivy</a></h3>
-        <p>Prevents a panic on bare input like <code class="mono">*:</code> and checks that the field exists when an Exists query is parsed.</p>
-      </article>
-      <article class="card">
-        <div class="meta"><span class="badge lab">docs</span><span class="tag">LikeC4</span><span class="date">Sep 2026</span></div>
-        <h3><a href="https://github.com/osyniakov/quickwit/tree/claude/layered-architecture-likec4-docs-l34q6x" target="_blank" rel="noopener">Architecture as code for agents</a></h3>
-        <p>Layered architecture docs for Quickwit as LikeC4 diagrams, written so AI coding agents can find their way around the codebase.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="projects">
-  <div class="wrap">
-    <p class="eyebrow mono">// built end-to-end</p>
-    <h2>Projects</h2>
-    <p class="intro">Products and tools I built for myself, mostly pair-programmed with Claude Code. Some are private repositories; I'm happy to walk through them.</p>
-    <div class="cards">
-      <article class="card feature">
-        <div class="meta"><span class="badge live">flagship</span><span class="tag">FastAPI</span><span class="tag">React PWA</span><span class="tag">Claude vision</span><span class="tag">Playwright</span><span class="tag">Railway</span><span class="date">Aug 2026</span></div>
-        <h3><a href="https://github.com/osyniakov/sandbox" target="_blank" rel="noopener">Basement Declutter</a></h3>
-        <p>Take a photo of something in the basement and get a verdict: sell, give away or throw away, with a suggested price. A background pipeline identifies the item with Claude vision, searches Kleinanzeigen for comparable listings, and calculates a condition-aware median price. It then drafts the listing title and description for you.</p>
-        <ul>
-          <li>150+ commits in ten days, planned as epics and tasks with the <span class="mono">beads</span> issue tracker</li>
-          <li>Google sign-in with an email allowlist, signed sessions, and an inventory with status tracking</li>
-          <li>Playwright E2E suite runs against the real deployed app on Railway, packaged as its own Docker image</li>
-        </ul>
-      </article>
-      <article class="card">
-        <div class="meta"><span class="badge private">private</span><span class="tag">Claude Code</span><span class="tag">GitHub Actions</span><span class="date">Sep 2026</span></div>
-        <h3>llm-wiki</h3>
-        <p>A personal knowledge base built on Andrej Karpathy's "LLM Wiki" pattern. An agent ingests raw sources into an interlinked markdown wiki instead of re-searching documents with RAG on every question.</p>
-        <ul>
-          <li>Open an issue labelled <span class="mono">ingest</span> and Claude opens a PR with the new wiki pages</li>
-          <li>Built on Munich open data: the rent index, Kitas, playgrounds, MVV lines, public toilets, development plans</li>
-          <li>Lint passes on demand catch broken backlinks and contradictions</li>
-        </ul>
-      </article>
-      <article class="card">
-        <div class="meta"><span class="badge private">private</span><span class="tag">Temporal</span><span class="tag">ETL</span><span class="date">Aug 2026</span></div>
-        <h3>temporal-etl-poc</h3>
-        <p>A newly started proof of concept for durable, retryable ETL pipelines on Temporal workflows.</p>
-      </article>
-      <article class="card">
-        <div class="meta"><span class="badge live">live</span><span class="tag">canvas</span><span class="tag">iPad</span><span class="date">Sep 2026</span></div>
-        <h3><a href="/play/">Play! &amp; Shop!</a></h3>
-        <p>Touch games for toddlers, drawn on a single canvas with no dependencies. <a href="/play/">Play</a> is a tap-and-discover game. The rest are pretend-play: a <a href="/shop/">supermarket checkout</a>, a <a href="/cook/">pizza kitchen</a>, a <a href="/wash/">car wash</a> and an <a href="/vet/">animal doctor</a>. All have German voice-over and install to the iPad home screen.</p>
-      </article>
-      <article class="card">
-        <div class="meta"><span class="badge live">live</span><span class="tag">RAG</span><span class="tag">widget</span><span class="date">Apr 2025</span></div>
-        <h3><a href="/m3sh.html">m3sh docs assistant</a></h3>
-        <p>A weekend demo that embeds a retrieval-augmented Q&amp;A widget on top of a documentation collection.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="timeline">
-  <div class="wrap">
-    <p class="eyebrow mono">// git log --oneline</p>
-    <h2>Timeline</h2>
-    <ol class="timeline">
-      <li><div class="when mono">2021–today</div><div class="what">Engineering Manager</div><p>Five years leading engineering teams: hiring, growing people, and shipping with them. Side projects and open source keep my own hands on the code.</p></li>
-      <li><div class="when mono">Sep 2026</div><div class="what">Fuzzing Tantivy &amp; Quickwit · llm-wiki · toddler games</div><p>ClusterFuzzLite harnesses, ES-compat fixes, StarRocks gap report, and LikeC4 architecture docs.</p></li>
-      <li><div class="when mono">Aug 2026</div><div class="what">Basement Declutter</div><p>Took an AI-assisted resale app from an empty repo to a Railway deployment with real-app E2E tests.</p></li>
-      <li><div class="when mono">Mar–Apr 2026</div><div class="what">Security fix in Quickwit · Tantivy hardening</div><p>Stopped credentials leaking in developer API output; brought pinned actions and Scorecard to Tantivy.</p></li>
-      <li><div class="when mono">Oct–Nov 2025</div><div class="what">Quickwit supply-chain hardening</div><p>A dozen PRs pinning dependencies and tightening CI permissions across Quickwit and its Helm charts.</p></li>
-      <li><div class="when mono">2016–2020</div><div class="what">JVM &amp; event-sourcing years</div><p>Spring Boot, Axon/CQRS microservices, React front-ends, OWASP dependency checking.</p></li>
-    </ol>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="wrap row">
-    <span>© 2026 Oleksii Syniakov · Munich</span>
-    <span>
-      <a href="https://www.linkedin.com/in/osyniakov" rel="me noopener" target="_blank">LinkedIn</a> ·
-      <a href="https://github.com/osyniakov" rel="me noopener" target="_blank">GitHub</a>
-    </span>
-  </div>
-</footer>
-
+<div style="background:#14100a;color:#e6d0a0;text-align:center;padding:30px 24px;border-top:6px solid #2a1a0e;border-bottom:2px solid #6b5436"><div style="font-family:Oswald,sans-serif;letter-spacing:.5em;font-size:13px;color:#f4d58a">— INTERMISSION —</div><div style="font-family:Rye,serif;font-size:28px;margin-top:8px">Please silence your Slack notifications. This is a saloon.</div></div>
+<!-- THE JOBS -->
+<div id="posse" style="background:#2a1a0e;color:#e6d0a0;border-top:6px solid #8f2f14"><div class="pad" style="max-width:1180px;margin:0 auto;padding:64px 40px">
+<div style="text-align:center;margin-bottom:32px"><h2 class="jh" style="margin:0 0 8px;font-family:Rye,serif;font-weight:400;font-size:64px;line-height:1;color:#f4d58a">A Few Good Jobs</h2><p style="margin:0;font-size:17px">Built end-to-end, mostly riding alongside Claude Code.</p></div>
+<div class="jobs" style="display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px">
+<div style="border:3px solid #f4d58a;padding:30px"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#f4d58a">THE BIG SCORE · FASTAPI · REACT PWA · PLAYWRIGHT · RAILWAY</div><div style="font-family:Rye,serif;font-size:42px;margin:10px 0 12px;line-height:1.05;color:#f4d58a"><a href="https://github.com/osyniakov/sandbox" target="_blank" rel="noopener" style="text-decoration:none">Basement Declutter ↗</a></div><div style="font-size:16px;line-height:1.65">Photograph an item. Get a verdict — sell, give away or throw away — with a price. 150+ commits in ten days, E2E-tested against the real deployment.</div></div>
+<div style="display:flex;flex-direction:column;gap:24px">
+<div style="border:3px solid #6b5436;padding:22px;flex:1"><div style="font-family:Rye,serif;font-size:24px;color:#f4d58a;margin-bottom:6px">llm-wiki <span style="font-size:13px;font-family:Oswald,sans-serif;letter-spacing:.1em">(PRIVATE)</span></div><div style="font-size:14px;line-height:1.6">Label an issue and Claude opens a PR with new wiki pages.</div></div>
+<div style="border:3px solid #6b5436;padding:22px;flex:1"><div style="font-family:Rye,serif;font-size:24px;color:#f4d58a;margin-bottom:6px"><a href="/m3sh.html" style="text-decoration:none">m3sh assistant ↗</a></div><div style="font-size:14px;line-height:1.6">A weekend RAG widget answering questions over a documentation set.</div></div>
+<div style="border:3px solid #6b5436;padding:22px;flex:1"><div style="font-family:Rye,serif;font-size:24px;color:#f4d58a;margin-bottom:6px">Play! &amp; Shop!</div><div style="font-size:14px;line-height:1.6">Toddler games on a single canvas. Zero dependencies.</div><div style="font-size:14px;margin-top:10px;line-height:2"><a href="/play/">Play</a> · <a href="/shop/">Shop</a> · <a href="/cook/">Pizza</a> · <a href="/wash/">Car wash</a> · <a href="/vet/">Vet</a></div></div>
+</div></div>
+<div style="margin-top:56px;padding-top:24px;border-top:2px solid #6b5436;text-align:center"><div style="font-family:Rye,serif;font-size:clamp(34px,10vw,44px);color:#f4d58a;margin-bottom:6px">Adiós, amigo.</div><div style="font-size:15px;font-style:italic;margin-bottom:14px">main is protected. So am I.</div><div class="foot" style="font-size:14px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap"><span>© 2026 Oleksii Syniakov · Munich</span><span>♪ Original synthesized score. No Morricone was harmed.</span><a href="https://www.linkedin.com/in/osyniakov">LinkedIn</a><a href="https://github.com/osyniakov">GitHub</a></div></div>
+</div></div>
+</div>
 <script>
-  (function () {
-    var root = document.documentElement;
-    try {
-      var saved = localStorage.getItem('theme');
-      if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
-    } catch (e) {}
-    document.getElementById('themeToggle').addEventListener('click', function () {
-      var current = root.getAttribute('data-theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      var next = current === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      try { localStorage.setItem('theme', next); } catch (e) {}
-    });
-  })();
+(function(){
+  var ctx,master,noise,timer,step=0,next=0,holes=[];
+  var hero=document.getElementById('hero'),btn=document.getElementById('shoot');
+  function ensure(){
+    if(ctx)return ctx;
+    var AC=window.AudioContext||window.webkitAudioContext; if(!AC)return null;
+    var c=ctx=new AC();
+    master=c.createGain(); master.gain.value=.55;
+    var d=c.createDelay(); d.delayTime.value=.42;
+    var fb=c.createGain(); fb.gain.value=.38; var wet=c.createGain(); wet.gain.value=.38;
+    master.connect(c.destination); master.connect(d); d.connect(fb); fb.connect(d); d.connect(wet); wet.connect(c.destination);
+    var len=c.sampleRate*2, buf=c.createBuffer(1,len,c.sampleRate), ch=buf.getChannelData(0);
+    for(var i=0;i<len;i++)ch[i]=Math.random()*2-1; noise=buf; return c;
+  }
+  function hz(m){return 440*Math.pow(2,(m-69)/12);}
+  function pluck(f,t,v){var c=ctx,o=c.createOscillator(),fl=c.createBiquadFilter(),g=c.createGain();
+    o.type='sawtooth';o.frequency.value=f;fl.type='lowpass';fl.frequency.setValueAtTime(2600,t);fl.frequency.exponentialRampToValueAtTime(400,t+.5);
+    g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+.8);
+    o.connect(fl);fl.connect(g);g.connect(master);o.start(t);o.stop(t+.85);}
+  function hoof(f,t){var c=ctx,o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*.5,t+.05);
+    g.gain.setValueAtTime(.16,t);g.gain.exponentialRampToValueAtTime(.0001,t+.07);o.connect(g);g.connect(master);o.start(t);o.stop(t+.08);}
+  function whistle(m,t,dur){var c=ctx,o=c.createOscillator(),g=c.createGain(),v=c.createOscillator(),vg=c.createGain();
+    o.type='sine';o.frequency.value=hz(m);v.frequency.value=5.4;vg.gain.value=5;v.connect(vg);vg.connect(o.frequency);
+    g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(.13,t+.12);g.gain.setValueAtTime(.13,t+dur-.1);g.gain.linearRampToValueAtTime(.0001,t+dur+.15);
+    o.connect(g);g.connect(master);o.start(t);v.start(t);o.stop(t+dur+.2);v.stop(t+dur+.2);}
+  var lead=[[0,74,3],[3,72,1],[4,69,4],[8,70,3],[11,69,1],[12,65,4],[16,74,3],[19,77,1],[20,76,2],[22,74,2],[24,72,6],[32,74,3],[35,72,1],[36,69,4],[40,70,3],[43,72,1],[44,74,4],[48,77,3],[51,76,1],[52,74,2],[54,72,2],[56,69,8]];
+  function play(s,t){
+    var bar=Math.floor(s/16)%4,roots=[38,38,34,33],chord=[[50,53,57],[50,53,57],[46,50,53],[45,49,52]][bar];
+    if(s%4===0)hoof(1150,t); if(s%4===1)hoof(780,t);
+    if(s%8===0)pluck(hz(roots[bar]),t,.3); if(s%8===4)pluck(hz(roots[bar]+7),t,.2);
+    if(s%2===0)pluck(hz(chord[(s/2)%3]+12),t,.09);
+    for(var i=0;i<lead.length;i++)if(lead[i][0]===s)whistle(lead[i][1],t,lead[i][2]*.36-.05);
+  }
+  function sched(){while(next<ctx.currentTime+.4){play(step,next);next+=.36;step=(step+1)%64;}}
+  function startMusic(){
+    var c=ensure(); if(!c)return; if(c.state==='suspended')c.resume(); if(timer)return;
+    var w=c.createBufferSource(); w.buffer=noise; w.loop=true;
+    var bp=c.createBiquadFilter(); bp.type='bandpass'; bp.frequency.value=420; bp.Q.value=.8;
+    var wg=c.createGain(); wg.gain.value=.05; var lg=c.createGain();
+    var lfo=c.createOscillator(); lfo.frequency.value=.15; lg.gain.value=.03; lfo.connect(lg); lg.connect(wg.gain);
+    w.connect(bp); bp.connect(wg); wg.connect(master); w.start(); lfo.start();
+    step=0; next=c.currentTime+.15; timer=setInterval(sched,100);
+  }
+  function bang(){
+    var c=ensure(); if(!c)return; if(c.state==='suspended')c.resume();
+    var t=c.currentTime,n=c.createBufferSource(); n.buffer=noise;
+    var f=c.createBiquadFilter(); f.type='lowpass'; f.frequency.setValueAtTime(5000,t); f.frequency.exponentialRampToValueAtTime(300,t+.3);
+    var g=c.createGain(); g.gain.setValueAtTime(.9,t); g.gain.exponentialRampToValueAtTime(.0001,t+.45);
+    n.connect(f); f.connect(g); g.connect(master); n.start(t,Math.random()); n.stop(t+.5);
+    var o=c.createOscillator(),og=c.createGain(); o.frequency.setValueAtTime(140,t); o.frequency.exponentialRampToValueAtTime(40,t+.2);
+    og.gain.setValueAtTime(.6,t); og.gain.exponentialRampToValueAtTime(.0001,t+.25); o.connect(og); og.connect(master); o.start(t); o.stop(t+.3);
+  }
+  btn.addEventListener('click',function(e){
+    try{startMusic();bang();}catch(err){}
+    var r=hero.getBoundingClientRect(),x=50+Math.random()*40,y=20+Math.random()*60;
+    if(e.clientX||e.clientY){x=(e.clientX-r.left)/r.width*100;y=(e.clientY-r.top)/r.height*100;}
+    var h=document.createElement('div'); h.setAttribute('aria-hidden','true');
+    h.style.cssText='position:absolute;z-index:4;pointer-events:none;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:radial-gradient(circle,#050302 0 38%,#3a2412 42% 62%,transparent 68%);left:'+x.toFixed(1)+'%;top:'+y.toFixed(1)+'%';
+    hero.appendChild(h); holes.push(h); if(holes.length>14)holes.shift().remove();
+  });
+})();
 </script>
 </body>
 </html>
