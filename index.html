@@ -8,6 +8,9 @@
 <meta name="theme-color" content="#2a1a0e">
 <meta property="og:title" content="Oleksii Syniakov — The Good, the Bad &amp; the Ugly">
 <meta property="og:description" content="Engineering leader. Hands-on with search infrastructure, supply-chain security and agent-driven engineering. Wanted: dead or alive-and-shipping.">
+<link rel="canonical" href="https://osyniakov.github.io/">
+<meta property="og:site_name" content="Oleksii Syniakov">
+<meta property="og:locale" content="en_GB">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://osyniakov.github.io/">
 <meta property="og:image" content="https://osyniakov.github.io/assets/og-wanted.jpg">
@@ -15,10 +18,11 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Wanted poster: Oleksii Syniakov, dead or alive-and-shipping, reward 19 merged PRs">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="Engineering Manager in Munich. Hands-on in Rust search infrastructure, supply-chain security and fuzzing.">
 <meta name="twitter:title" content="Oleksii Syniakov — The Good, the Bad &amp; the Ugly">
 <meta name="twitter:image" content="https://osyniakov.github.io/assets/og-wanted.jpg">
-<script>try{if(!sessionStorage.getItem('introSeen')&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!location.hash)document.documentElement.classList.add('intro')}catch(e){}</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1a0e'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='serif' font-size='34' font-weight='700' fill='%23f4d58a'%3EO%3C/text%3E%3C/svg%3E">
+<script>try{if(!sessionStorage.getItem('introSeen')&&!(+localStorage.getItem('introSeenAt')>Date.now()-2592e6)&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!location.hash)document.documentElement.classList.add('intro')}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1a0e'/%3E%3Cpolygon points='32,8 38.6,24.4 56,25.5 42.6,36.9 46.9,54 32,44.5 17.1,54 21.4,36.9 8,25.5 25.4,24.4' fill='%23f4d58a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -45,8 +49,6 @@ html{-webkit-text-size-adjust:100%}
 .pr{grid-template-columns:minmax(0,1fr) auto!important;gap:2px 12px!important}
 .pr span:nth-child(2){grid-column:1/-1;grid-row:2}
 .pr span:last-child{text-align:right!important}
-.topbar{justify-content:center!important;text-align:center}
-.nav{gap:14px!important;justify-content:center;flex-wrap:wrap}
 .poster{transform:rotate(1.2deg)!important;box-shadow:6px 8px 0 rgba(42,26,14,.45)!important}
 .sect{padding-top:44px!important;padding-bottom:36px!important}
 .bigquote{font-size:20px!important}
@@ -57,23 +59,23 @@ html.intro #intro{display:flex}
 html.intro body{overflow:hidden}
 #intro.out{animation:inOut .5s forwards}
 @keyframes inOut{to{opacity:0}}
-.in-strip{position:absolute;left:0;right:0;top:50%;width:100%;aspect-ratio:2.39/1;max-height:70vh;transform:translateY(-50%);overflow:hidden;animation:inStrip 1.5s ease-out forwards}
+.in-strip{position:absolute;left:0;right:0;top:50%;width:100%;aspect-ratio:2.39/1;max-height:70vh;transform:translateY(-50%);overflow:hidden;animation:inStrip 1s ease-out forwards}
 @media (max-aspect-ratio:1/1){.in-strip{aspect-ratio:1.5/1}}
 @keyframes inStrip{0%{opacity:0}14%{opacity:1}80%{opacity:1}100%{opacity:0}}
-.in-eyes{position:absolute;inset:0;background:url(/assets/wanted-portrait.jpg) 57% 55%/cover no-repeat;transform-origin:57% 55%;animation:inZoom 1.5s ease-out forwards}
+.in-eyes{position:absolute;inset:0;background:url(/assets/wanted-portrait.jpg) 57% 55%/cover no-repeat;transform-origin:57% 55%;animation:inZoom 1s ease-out forwards}
 @keyframes inZoom{from{transform:scale(1)}to{transform:scale(1.2)}}
 .in-vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 35%,rgba(0,0,0,.8) 100%)}
-.in-cap{position:absolute;bottom:12%;font-family:Oswald,sans-serif;letter-spacing:.4em;text-transform:uppercase;font-size:13px;opacity:0;animation:inCap 1.3s .2s forwards}
+.in-cap{position:absolute;bottom:12%;font-family:Oswald,sans-serif;letter-spacing:.4em;text-transform:uppercase;font-size:13px;opacity:0;animation:inCap .9s .1s forwards}
 @keyframes inCap{0%{opacity:0}30%,70%{opacity:1}100%{opacity:0}}
 .in-card{position:absolute;font-family:Rye,serif;font-size:clamp(48px,14vw,150px);line-height:1;opacity:0;padding:0 16px}
-.in-card.c1{color:#f4d58a;animation:slam .55s 1.5s both}.in-card.c2{color:#e8895a;animation:slam .55s 2.05s both}.in-card.c3{color:#c9a96a;animation:slam .55s 2.6s both}
+.in-card.c1{color:#f4d58a;animation:slam .42s .9s both}.in-card.c2{color:#e8895a;animation:slam .42s 1.3s both}.in-card.c3{color:#c9a96a;animation:slam .42s 1.7s both}
 @keyframes slam{0%{opacity:0;transform:scale(1.7)}14%{opacity:1;transform:scale(1)}88%{opacity:1}100%{opacity:0}}
-.in-name{position:absolute;opacity:0;padding:0 20px;animation:inName .9s 3.15s both}
+.in-name{position:absolute;opacity:0;padding:0 20px;animation:inName .6s 2.1s both}
 .in-name b{display:block;font-family:Rye,serif;font-weight:400;font-size:clamp(34px,8.5vw,88px);line-height:1.05;color:#f4d58a}
 .in-name span{display:block;margin-top:10px;font-family:Oswald,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:13px}
 @keyframes inName{0%{opacity:0;transform:scale(.94)}100%{opacity:1;transform:scale(1)}}
-#introSkip{position:absolute;right:20px;bottom:20px;min-height:44px;padding:0 18px;background:transparent;color:#f4d58a;border:2px solid #f4d58a;font-family:Oswald,sans-serif;letter-spacing:.2em;text-transform:uppercase;font-size:12px;cursor:pointer}
-.arena{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;min-height:280px;border:4px solid #2a1a0e;background:#2a1a0e;color:#f4d58a;cursor:pointer;font-family:Rye,serif;font-size:clamp(36px,9vw,72px);line-height:1.05;padding:24px;text-align:center;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#introSkip{position:absolute;right:20px;bottom:20px;min-height:48px;padding:0 22px;background:transparent;color:#f4d58a;border:2px solid #f4d58a;font-family:Oswald,sans-serif;letter-spacing:.2em;text-transform:uppercase;font-size:14px;cursor:pointer}
+.arena{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;min-height:230px;border:4px solid #2a1a0e;background:#2a1a0e;color:#f4d58a;cursor:pointer;font-family:Rye,serif;font-size:clamp(36px,9vw,72px);line-height:1.05;padding:24px;text-align:center;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 .arena small{font-family:'Special Elite','Courier New',monospace;font-size:16px;color:#e6d0a0;letter-spacing:0}
 .arena[data-s="wait"]{background:#4a210e}
 .arena[data-s="draw"]{background:#f4d58a;color:#8f2f14;border-color:#8f2f14}
@@ -95,8 +97,37 @@ html.intro body{overflow:hidden}
 .kidcard:nth-child(odd){transform:rotate(-1.4deg)}.kidcard:nth-child(even){transform:rotate(1.2deg)}
 .kidcard:hover,.kidcard:focus-visible{transform:rotate(0) translateY(-4px);color:#2a1a0e}
 .kidcard b{display:block;font-family:Rye,serif;font-weight:400;font-size:28px;line-height:1.05;margin-bottom:6px}
-@media (max-width:900px){.kids{grid-template-columns:repeat(2,minmax(0,1fr))}.kids .kidcard:last-child{grid-column:1/-1}}
-@media (prefers-reduced-motion:reduce){.grain,.flick,.scr{animation:none}}
+@media (max-width:900px){.kids{grid-template-columns:repeat(2,minmax(0,1fr))}.kids .kidcard:last-child{grid-column:1/-1}}html{scroll-behavior:auto}
+[id]{scroll-margin-top:64px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #8f2f14;outline-offset:2px;box-shadow:0 0 0 6px #f4d58a}
+.sym{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.topbar{position:sticky;top:0;z-index:60;background:#2a1a0e;color:#e6d0a0;font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.14em;font-size:13px;text-transform:uppercase;padding:0 20px;display:flex;align-items:center;gap:18px;min-height:52px}
+.topbar .brand{white-space:nowrap;text-decoration:none;font-weight:700;color:#f4d58a}
+.topbar .nav{display:flex;gap:22px;align-items:center;margin-left:auto}
+.topbar .cta{white-space:nowrap;min-height:40px;display:inline-flex;align-items:center;padding:0 16px;background:#f4d58a;color:#2a1a0e;text-decoration:none;font-weight:700;border:2px solid #f4d58a}
+.topbar .cta:hover{background:transparent;color:#f4d58a}
+#snd{position:fixed;right:14px;bottom:14px;z-index:70;min-height:48px;padding:0 16px;background:#2a1a0e;color:#f4d58a;border:3px solid #f4d58a;font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;cursor:pointer;box-shadow:3px 4px 0 rgba(0,0,0,.45)}
+#snd[aria-pressed="true"]{background:#f4d58a;color:#2a1a0e;border-color:#2a1a0e}
+.rec{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 20px;padding:13px 0;border-bottom:1px solid #b9a273;align-items:baseline}
+.rec>span{line-height:1.55}
+.rec>b{font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.08em;color:#8f2f14;font-size:14px;white-space:nowrap}
+.saloon{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.h2s{font-size:clamp(38px,6.4vw,56px)!important}
+.bul{margin:16px 0 0;padding-left:20px;font-size:15px;line-height:1.65}
+.fbtn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:16px;text-decoration:none;border:3px solid #f4d58a;color:#f4d58a}
+.fbtn.p{background:#f4d58a;color:#2a1a0e}
+.fbtn:hover{background:#f4d58a;color:#2a1a0e}.fbtn.p:hover{background:transparent;color:#f4d58a}
+@media (max-width:900px){
+.saloon{grid-template-columns:minmax(0,1fr);gap:56px}
+.rec{grid-template-columns:minmax(0,1fr)}
+.topbar{gap:10px;padding:0 12px}
+.topbar .nav{flex:1;margin-left:0;overflow-x:auto;gap:16px;white-space:nowrap;scrollbar-width:none}
+.topbar .nav::-webkit-scrollbar{display:none}
+.topbar .brand{display:none}
+#snd{right:10px;bottom:10px}
+}
+@media (prefers-reduced-motion:reduce)
+{.grain,.flick,.scr{animation:none}}
 </style>
 </head>
 <body>
@@ -108,12 +139,14 @@ html.intro body{overflow:hidden}
 <button id="introSkip" type="button">Skip ▸</button>
 </div>
 <div id="site">
-<div style="position:relative;overflow:hidden;background:#e6d0a0;color:#2a1a0e;font-family:'Special Elite','Courier New',monospace">
+<div style="position:relative;overflow:clip;background:#e6d0a0;color:#2a1a0e;font-family:'Special Elite','Courier New',monospace">
 <div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:50;mix-blend-mode:multiply"><svg class="grain" width="120%" height="120%" style="position:absolute;left:-10%;top:-10%;opacity:.28"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg></div>
 <!-- ticker -->
-<div style="background:#2a1a0e;color:#e6d0a0;font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.18em;font-size:13px;text-transform:uppercase;padding:6px 20px;display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;align-items:center" class="topbar"><span>Munich Territory · Est. 2016</span><span class="nav" style="display:flex;gap:28px;align-items:center"><a href="#good">The Good</a><a href="#bad">The Bad</a><a href="#ugly">The Ugly</a><a href="#duel">The Duel</a><a href="#sheriff">Sheriff</a><a href="#posse">The Jobs</a><a href="#kids">Kids</a></span></div>
+<header class="topbar"><a class="brand" href="#top">O. Syniakov · Munich</a><nav class="nav" aria-label="Sections"><a href="#record">Record</a><a href="#good">Work</a><a href="#posse">Projects</a><a href="#duel">Saloon</a><a href="#kids">Kids</a></nav><a class="cta" href="https://www.linkedin.com/in/osyniakov" target="_blank" rel="noopener">Contact ↗</a></header>
+<main id="main">
 
 <!-- hero: sun-baked desert -->
+<div id="top"></div>
 <div id="hero" class="flick" style="position:relative;background:#d98a2b;overflow:hidden;border-bottom:6px solid #2a1a0e;cursor:crosshair">
 <svg aria-hidden="true" viewBox="0 0 1280 520" preserveAspectRatio="xMidYMax slice" style="position:absolute;inset:0;width:100%;height:100%">
 <rect class="sk0" width="1280" height="520" fill="#e8a23c"/>
@@ -133,12 +166,13 @@ html.intro body{overflow:hidden}
 
 <div class="hero-grid" style="position:relative;z-index:2;pointer-events:none;max-width:1180px;margin:0 auto;padding:98px 40px 106px;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:56px;align-items:center">
 <div>
-<div style="font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.3em;text-transform:uppercase;font-size:14px;color:var(--ink);margin-bottom:16px">A film by nobody · starring one engineering manager</div>
+<div style="font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.3em;text-transform:uppercase;font-size:14px;color:var(--ink);margin-bottom:16px">A film by nobody</div>
 <h1 class="h1" style="margin:0;font-family:Rye,serif;font-weight:400;font-size:88px;line-height:.98;color:var(--ink);text-shadow:3px 3px 0 var(--inksh)">Oleksii<br>Syniakov</h1>
+<div style="margin:18px 0 0;background:#e6d0a0;color:#2a1a0e;border:3px solid #2a1a0e;padding:12px 16px;max-width:560px;pointer-events:auto"><div style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:clamp(16px,2.4vw,20px)">Engineering Manager · Munich</div><div style="font-size:16px;line-height:1.5;margin-top:4px">Hands-on in Rust search infrastructure, supply-chain security and fuzzing.</div></div>
 <p style="margin:24px 0 28px;font-size:20px;line-height:1.55;color:#2a1a0e;max-width:560px;background:#e6d0a0;padding:14px 18px;border:3px solid #2a1a0e">Five years running engineering crews. Still rides out on the side to fix bugs in Quickwit and Tantivy, lock down supply chains, and fuzz parsers until they confess.</p>
-<div style="display:flex;gap:14px;flex-wrap:wrap;pointer-events:auto"><a href="https://www.linkedin.com/in/osyniakov" style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 22px;background:#2a1a0e;color:#e6d0a0;text-decoration:none;border:3px solid #2a1a0e">Hire the man ↗</a><a href="https://github.com/osyniakov" style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 22px;background:#e6d0a0;color:#2a1a0e;text-decoration:none;border:3px solid #2a1a0e">GitHub ↗</a></div>
+<div style="display:flex;gap:14px;flex-wrap:wrap;pointer-events:auto"><a href="https://www.linkedin.com/in/osyniakov" style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 22px;background:#2a1a0e;color:#e6d0a0;text-decoration:none;border:3px solid #2a1a0e">Hire the man · LinkedIn ↗</a><a href="https://github.com/osyniakov" style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:14px 22px;background:#e6d0a0;color:#2a1a0e;text-decoration:none;border:3px solid #2a1a0e">GitHub ↗</a></div>
 <p style="margin:26px 0 0;font-size:16px;line-height:1.55;font-style:italic;max-width:560px;background:#e6d0a0;padding:12px 16px;border:3px solid #2a1a0e;pointer-events:auto">“You see, in this world there’s two kinds of engineers, my friend: those who pin their dependencies, and those who get pwned. <b>You pin.</b>”</p>
-<p style="margin:14px 0 0;font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#f4d58a;background:#2a1a0e;display:inline-block;padding:6px 12px">Tap anywhere to start the score. Tap the desert to fire a shot.</p>
+<p style="margin:14px 0 0;font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#f4d58a;background:#2a1a0e;display:inline-block;padding:6px 12px">Tap the desert to fire a shot. Sound is off until you switch it on.</p>
 </div>
 <!-- wanted poster -->
 <div style="text-align:center"><div class="poster" style="transform:rotate(2deg);background:#efdcae;border:4px solid #2a1a0e;outline:2px solid #2a1a0e;outline-offset:5px;padding:28px 26px;text-align:center;box-shadow:10px 12px 0 rgba(42,26,14,.45)">
@@ -157,26 +191,38 @@ html.intro body{overflow:hidden}
 
 <!-- stats -->
 <div style="background:#2a1a0e;color:#e6d0a0"><div class="pad stats" style="max-width:1180px;margin:0 auto;padding:28px 40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;text-align:center">
-<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1"><span id="stat-prs">19</span></div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">PRs merged upstream</div></div>
-<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">5 yrs</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">as Engineering Manager</div></div>
-<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">3</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">panics caught by fuzzing</div></div>
-<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">150+</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">agent commits, Aug 2026</div></div>
+<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1"><span id="stat-prs">19</span></div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">PRs merged upstream</div><div style="font-size:13px;line-height:1.4;font-style:italic;color:#d8c490;margin-top:4px">Selected five below · <a href="https://github.com/search?q=author%3Aosyniakov+is%3Apr+is%3Amerged&amp;type=pullrequests" target="_blank" rel="noopener" style="color:#f4d58a">all on GitHub</a></div></div>
+<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">5 yrs</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">as Engineering Manager</div><div style="font-size:13px;line-height:1.4;font-style:italic;color:#d8c490;margin-top:4px">2021 to today: hiring, growing people, shipping</div></div>
+<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">3</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">panics caught by fuzzing</div><div style="font-size:13px;line-height:1.4;font-style:italic;color:#d8c490;margin-top:4px">Found before release; reads now bounds-checked</div></div>
+<div><div class="sn" style="font-family:Rye,serif;font-size:50px;color:#f4d58a;line-height:1">150+</div><div style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:6px">agent-driven commits, Aug 2026</div><div style="font-size:13px;line-height:1.4;font-style:italic;color:#d8c490;margin-top:4px">In ten days: Basement Declutter, live on Railway with Playwright E2E</div></div>
 </div>
 <div style="text-align:center;padding:0 24px 18px;font-size:13px;font-style:italic;color:#d8c490">* No stand-ups were harmed in the making of these numbers.</div>
 <div style="max-width:1180px;margin:0 auto;padding:4px 20px 28px;display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap"><div id="sign" aria-live="polite" style="background:#5a3a1c;border:3px solid #f4d58a;padding:12px 22px;font-family:Rye,serif;font-size:clamp(17px,4.2vw,22px);line-height:1.3;color:#f4d58a;text-align:center;max-width:760px;box-shadow:4px 5px 0 rgba(0,0,0,.45)">“Pin your dependencies, partner.”</div><button id="sign-next" type="button" style="min-height:44px;padding:0 16px;background:transparent;color:#f4d58a;border:2px solid #f4d58a;font-family:Oswald,sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:12px;font-weight:700;cursor:pointer">Another one</button></div></div>
 
+<div id="record" class="pad sect" style="max-width:1180px;margin:0 auto;padding:56px 40px 40px">
+<div style="text-align:center;margin-bottom:26px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#8f2f14">THE RECORD</div><h2 class="chh h2s" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;line-height:1">Leadership &amp; Track Record</h2></div>
+<div style="max-width:900px;margin:0 auto;border-top:3px solid #2a1a0e">
+<div class="rec"><b>2021 – today</b><span><strong>Engineering Manager.</strong> Five years leading engineering teams: hiring, growing people and shipping with them.</span></div>
+<div class="rec"><b>Sep 2026</b><span>Fuzzing for Tantivy and Quickwit, an agent-maintained knowledge base, and the toddler games.</span></div>
+<div class="rec"><b>Aug 2026</b><span>Basement Declutter: an AI-assisted resale app from an empty repo to a Railway deployment with real-app E2E tests.</span></div>
+<div class="rec"><b>Mar – Apr 2026</b><span>Stopped credentials leaking from Quickwit’s developer API; brought pinned actions and Scorecard to Tantivy.</span></div>
+<div class="rec"><b>Oct – Nov 2025</b><span>Quickwit supply-chain hardening: a dozen PRs pinning dependencies and tightening CI permissions.</span></div>
+<div class="rec"><b>2016 – 2020</b><span>JVM and event-sourcing years: Spring Boot, Axon/CQRS microservices, React front-ends, OWASP dependency checking.</span></div>
+</div>
+<!-- TODO(Oleksii): team size and seniority mix, employers/dates to publish, outcome numbers, availability, CV link. Add as .rec rows above; nothing invented here. -->
+</div>
 <div class="pad" style="max-width:1180px;margin:0 auto;padding:0 40px">
 <!-- THE GOOD -->
 <div class="sect" id="good" style="padding:72px 0 48px">
 <div style="text-align:center;margin-bottom:32px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#8f2f14">CHAPTER I</div><h2 class="chh" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;font-size:84px;line-height:1">The Good</h2><p style="margin:0 auto;max-width:620px;font-size:17px;line-height:1.55">Pull requests merged into towns I don’t own. Mostly sheriff’s paperwork: pinning, permissions and Scorecard. Nobody was reviewed at gunpoint.</p></div>
 <div style="border:4px solid #2a1a0e;background:#efdcae">
-<div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/quickwit/pull/6191" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #6191 ↗</a></span><span>Redact sensitive credentials in the developer API debug output</span><span style="text-align:right;font-size:14px">Mar 2026</span></div>
-<div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/tantivy/pull/2909" target="_blank" rel="noopener" style="text-decoration:none">TANTIVY #2909 ↗</a></span><span>Add OpenSSF Scorecard workflow</span><span style="text-align:right;font-size:14px">Apr 2026</span></div>
-<div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/tantivy/pull/2896" target="_blank" rel="noopener" style="text-decoration:none">TANTIVY #2896 ↗</a></span><span>Pin Actions to commit SHAs, restrict token permissions</span><span style="text-align:right;font-size:14px">Mar 2026</span></div>
-<div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/quickwit/pull/5969" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #5969 ↗</a></span><span>Add OpenSSF Scorecard workflow</span><span style="text-align:right;font-size:14px">Nov 2025</span></div>
-<div class="pr" style="display:grid;grid-template-columns:140px minmax(0,1fr) 120px;gap:16px;padding:16px 24px;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14"><a href="https://github.com/quickwit-oss/quickwit/pull/5944" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #5944 ↗</a></span><span>Pin GitHub Action dependencies to commit SHAs</span><span style="text-align:right;font-size:14px">Oct 2025</span></div>
+<div class="pr" style="display:grid;grid-template-columns:176px minmax(0,1fr) 110px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14;white-space:nowrap"><a href="https://github.com/quickwit-oss/quickwit/pull/6191" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #6191 ↗</a></span><span>Redact sensitive credentials in the developer API debug output</span><span style="text-align:right;font-size:14px">Mar 2026</span></div>
+<div class="pr" style="display:grid;grid-template-columns:176px minmax(0,1fr) 110px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14;white-space:nowrap"><a href="https://github.com/quickwit-oss/tantivy/pull/2909" target="_blank" rel="noopener" style="text-decoration:none">TANTIVY #2909 ↗</a></span><span>Add OpenSSF Scorecard workflow</span><span style="text-align:right;font-size:14px">Apr 2026</span></div>
+<div class="pr" style="display:grid;grid-template-columns:176px minmax(0,1fr) 110px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14;white-space:nowrap"><a href="https://github.com/quickwit-oss/tantivy/pull/2896" target="_blank" rel="noopener" style="text-decoration:none">TANTIVY #2896 ↗</a></span><span>Pin Actions to commit SHAs, restrict token permissions</span><span style="text-align:right;font-size:14px">Mar 2026</span></div>
+<div class="pr" style="display:grid;grid-template-columns:176px minmax(0,1fr) 110px;gap:16px;padding:16px 24px;border-bottom:2px solid #2a1a0e;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14;white-space:nowrap"><a href="https://github.com/quickwit-oss/quickwit/pull/5969" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #5969 ↗</a></span><span>Add OpenSSF Scorecard workflow</span><span style="text-align:right;font-size:14px">Nov 2025</span></div>
+<div class="pr" style="display:grid;grid-template-columns:176px minmax(0,1fr) 110px;gap:16px;padding:16px 24px;align-items:baseline"><span style="font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.06em;color:#8f2f14;white-space:nowrap"><a href="https://github.com/quickwit-oss/quickwit/pull/5944" target="_blank" rel="noopener" style="text-decoration:none">QUICKWIT #5944 ↗</a></span><span>Pin GitHub Action dependencies to commit SHAs</span><span style="text-align:right;font-size:14px">Oct 2025</span></div>
 </div>
-<p style="margin:14px 0 0;text-align:center;font-size:15px">More on file at <a href="https://github.com/quickwit-oss/quickwit" style="color:#8f2f14">quickwit-oss/quickwit</a> and the Helm charts.</p>
+<p style="margin:14px 0 0;text-align:center;font-size:15px">Selected five. <a href="https://github.com/search?q=author%3Aosyniakov+is%3Apr+is%3Amerged&amp;type=pullrequests" target="_blank" rel="noopener" style="color:#8f2f14">See every merged PR on GitHub ↗</a></p>
 <p class="bigquote" style="margin:10px 0 0;text-align:center;font-size:16px;font-style:italic">“When you have to merge, merge. Don’t comment.” — every maintainer, eventually</p>
 </div>
 
@@ -185,7 +231,7 @@ html.intro body{overflow:hidden}
 <div style="text-align:center;margin-bottom:32px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#8f2f14">CHAPTER II</div><h2 class="chh" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;font-size:84px;line-height:1">The Bad</h2><p style="margin:0 auto;max-width:620px;font-size:17px;line-height:1.55">The outlaws I tracked down: panics, leaks and bad input, caught before they hit production. Wanted: <code style="font-family:inherit">panic!()</code>. Reward: a green CI.</p></div>
 <div class="row3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
 <div style="border:4px solid #2a1a0e;padding:26px;background:#2a1a0e;color:#e6d0a0"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#f4d58a">TANTIVY · RUST</div><div style="font-family:Rye,serif;font-size:28px;margin:8px 0 10px;line-height:1.15">Three panics in the columnar saloon</div><div style="font-size:15px;line-height:1.6">cargo-fuzz harnesses with ClusterFuzzLite on every PR found them; stats and compact-space reads are now bounds-checked.</div></div>
-<div style="border:4px solid #2a1a0e;padding:26px;background:#2a1a0e;color:#e6d0a0"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#f4d58a">QUICKWIT · SECURITY</div><div style="font-family:Rye,serif;font-size:28px;margin:8px 0 10px;line-height:1.15">Credentials caught leaking</div><div style="font-size:15px;line-height:1.6">The developer API debug output was spilling secrets. Redacted, merged upstream. Loose lips sink ships; loose logs sink startups.</div></div>
+<div style="border:4px solid #2a1a0e;padding:26px;background:#2a1a0e;color:#e6d0a0"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#f4d58a">QUICKWIT · SECURITY</div><div style="font-family:Rye,serif;font-size:28px;margin:8px 0 10px;line-height:1.15">Credentials caught leaking</div><div style="font-size:15px;line-height:1.6">Debug output was spilling secrets. The fix is Quickwit #6191, listed in <a href="#good" style="color:#f4d58a">The Good</a>. Loose lips sink ships; loose logs sink startups.</div></div>
 <div style="border:4px solid #2a1a0e;padding:26px;background:#2a1a0e;color:#e6d0a0"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#f4d58a">TANTIVY · QUERY PARSER</div><div style="font-family:Rye,serif;font-size:28px;margin:8px 0 10px;line-height:1.15">One bare “*:” brought it down</div><div style="font-size:15px;line-height:1.6">An Exists query panicked on bare input. Now it checks the field exists first. Even a lone asterisk can ruin your day.</div></div>
 </div>
 </div>
@@ -201,40 +247,41 @@ html.intro body{overflow:hidden}
 </div>
 </div>
 </div>
+<div style="background:#8f2f14;color:#f4d58a;text-align:center;padding:44px 24px;border-top:6px solid #2a1a0e;border-bottom:6px solid #2a1a0e"><div style="font-family:Rye,serif;font-size:clamp(30px,6vw,52px);line-height:1.05">Seen enough? Let’s talk.</div><p style="margin:12px auto 22px;max-width:560px;font-size:17px;line-height:1.55">Engineering leadership, search infrastructure or security work. LinkedIn is the fastest route.</p><div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap"><a class="fbtn p" href="https://www.linkedin.com/in/osyniakov" target="_blank" rel="noopener">LinkedIn ↗</a><a class="fbtn" href="https://github.com/osyniakov" target="_blank" rel="noopener">GitHub ↗</a></div></div>
 
-<div id="duel" class="pad sect" style="max-width:1180px;margin:0 auto;padding:56px 40px 64px;border-top:4px double #2a1a0e">
-<div style="text-align:center;margin-bottom:28px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#8f2f14">CHAPTER IV · HIGH NOON</div><h2 class="chh" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;font-size:84px;line-height:1">The Duel</h2><p style="margin:0 auto;max-width:620px;font-size:17px;line-height:1.55">Think you’re quick on the draw? Tap to start, wait for it, then tap the instant you see <b>DRAW!</b> Faster than a code review. Probably.</p></div>
-<div style="max-width:720px;margin:0 auto">
-<button id="duel-btn" class="arena" type="button" data-s="idle"><span id="duel-msg">Tap to start</span><small id="duel-sub">Then wait for it…</small></button>
-<div class="duel-meta"><span>Last: <b id="duel-last">—</b> ms</span><span>Best: <b id="duel-best">—</b> ms</span></div>
-<div style="text-align:center"><button id="duel-share" type="button">Challenge a friend</button></div>
-<div id="duel-live" aria-live="polite" style="position:absolute;left:-9999px"></div>
-</div></div>
-<div id="sheriff" class="pad sect" style="max-width:1180px;margin:0 auto;padding:56px 40px 64px;border-top:4px double #2a1a0e">
-<div style="text-align:center;margin-bottom:28px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#8f2f14">CHAPTER V · THE SHERIFF’S OFFICE</div><h2 class="chh" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;font-size:84px;line-height:1">Ask the Sheriff</h2><p style="margin:0 auto;max-width:620px;font-size:17px;line-height:1.55">Questions about the man? The sheriff keeps the file. <i>(Keyword-powered, no AI, and nothing leaves your browser.)</i></p></div>
-<div style="max-width:760px;margin:0 auto;border:4px solid #2a1a0e;background:#efdcae">
-<div id="sh-log" role="log" aria-live="polite" aria-label="Conversation with the sheriff" style="padding:20px;min-height:230px;max-height:420px;overflow-y:auto;display:flex;flex-direction:column;gap:12px"></div>
-<div id="sh-chips" style="display:flex;flex-wrap:wrap;gap:8px;padding:0 20px 16px"></div>
-<form id="sh-form" style="display:flex;border-top:4px solid #2a1a0e"><label for="sh-input" style="position:absolute;left:-9999px">Ask the sheriff a question</label><input id="sh-input" type="text" autocomplete="off" maxlength="120" placeholder="Ask about open source, fuzzing, hiring…" style="flex:1;min-width:0;border:0;border-radius:0;padding:16px;font-family:inherit;font-size:16px;background:#e6d0a0;color:#2a1a0e"><button type="submit" style="min-height:52px;padding:0 22px;background:#2a1a0e;color:#f4d58a;border:0;font-family:Oswald,sans-serif;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px;cursor:pointer">Ask</button></form>
-</div></div>
-<div style="background:#14100a;color:#e6d0a0;text-align:center;padding:30px 24px;border-top:6px solid #2a1a0e;border-bottom:2px solid #6b5436"><div style="font-family:Oswald,sans-serif;letter-spacing:.5em;font-size:13px;color:#f4d58a">— INTERMISSION —</div><div style="font-family:Rye,serif;font-size:28px;margin-top:8px">Please silence your Slack notifications. This is a saloon.</div></div>
+
+
+
+
 <!-- THE JOBS -->
 <div id="posse" style="background:#2a1a0e;color:#e6d0a0;border-top:6px solid #8f2f14"><div class="pad" style="max-width:1180px;margin:0 auto;padding:64px 40px">
 <div style="text-align:center;margin-bottom:32px"><h2 class="jh" style="margin:0 0 8px;font-family:Rye,serif;font-weight:400;font-size:64px;line-height:1;color:#f4d58a">A Few Good Jobs</h2><p style="margin:0;font-size:17px">Built end-to-end, mostly riding alongside Claude Code.</p></div>
 <div class="jobs" style="display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px">
-<div style="border:3px solid #f4d58a;padding:30px"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#f4d58a">THE BIG SCORE · FASTAPI · REACT PWA · PLAYWRIGHT · RAILWAY</div><div style="font-family:Rye,serif;font-size:42px;margin:10px 0 12px;line-height:1.05;color:#f4d58a"><a href="https://github.com/osyniakov/sandbox" target="_blank" rel="noopener" style="text-decoration:none">Basement Declutter ↗</a></div><div style="font-size:16px;line-height:1.65">Photograph an item. Get a verdict — sell, give away or throw away — with a price. 150+ commits in ten days, E2E-tested against the real deployment.</div></div>
+<div style="border:3px solid #f4d58a;padding:30px"><div style="font-family:Oswald,sans-serif;letter-spacing:.2em;font-size:12px;color:#f4d58a">THE BIG SCORE · FASTAPI · REACT PWA · PLAYWRIGHT · RAILWAY</div><div style="font-family:Rye,serif;font-size:42px;margin:10px 0 12px;line-height:1.05;color:#f4d58a"><a href="https://github.com/osyniakov/sandbox" target="_blank" rel="noopener" style="text-decoration:none">Basement Declutter ↗</a></div><div style="font-size:16px;line-height:1.65">Photograph an item. Get a verdict — sell, give away or throw away — with a price. 150+ commits in ten days, E2E-tested against the real deployment.<ul class="bul"><li>150+ commits in ten days, planned as epics and tasks with the <span style="font-family:Oswald,sans-serif;letter-spacing:.05em">beads</span> issue tracker</li><li>Google sign-in with an email allowlist, signed sessions, and an inventory with status tracking</li><li>Playwright E2E suite runs against the real deployed app on Railway, packaged as its own Docker image</li></ul></div></div>
 <div style="display:flex;flex-direction:column;gap:24px">
 <div style="border:3px solid #6b5436;padding:22px;flex:1"><div style="font-family:Rye,serif;font-size:24px;color:#f4d58a;margin-bottom:6px">llm-wiki <span style="font-size:13px;font-family:Oswald,sans-serif;letter-spacing:.1em">(PRIVATE)</span></div><div style="font-size:14px;line-height:1.6">Label an issue and Claude opens a PR with new wiki pages.</div></div>
 <div style="border:3px solid #6b5436;padding:22px;flex:1"><div style="font-family:Rye,serif;font-size:24px;color:#f4d58a;margin-bottom:6px"><a href="/m3sh.html" style="text-decoration:none">m3sh assistant ↗</a></div><div style="font-size:14px;line-height:1.6">A weekend RAG widget answering questions over a documentation set.</div></div>
 <div style="border:3px solid #6b5436;padding:22px;flex:1"><div style="font-family:Rye,serif;font-size:24px;color:#f4d58a;margin-bottom:6px">Play! &amp; Shop!</div><div style="font-size:14px;line-height:1.6">Toddler games on a single canvas. Zero dependencies.</div><div style="font-size:14px;margin-top:10px;line-height:2"><a href="/play/">Play</a> · <a href="/shop/">Shop</a> · <a href="/cook/">Pizza</a> · <a href="/wash/">Car wash</a> · <a href="/vet/">Vet</a></div></div>
-</div></div>
-<div id="kids" style="margin-top:64px;padding-top:44px;border-top:2px solid #6b5436"><div style="text-align:center;margin-bottom:28px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#f4d58a">THE LITTLE DEPUTIES</div><h2 class="jh" style="margin:6px 0 10px;font-family:Rye,serif;font-weight:400;font-size:64px;line-height:1;color:#f4d58a">Kids’ Corner</h2><p style="margin:0 auto;max-width:620px;font-size:16px;line-height:1.6">Toddler games, built for an iPad and a very small sheriff. One canvas each, zero dependencies, zero ads, zero tantrums.*</p></div>
+</div></div></div></div>
+<div style="background:#14100a;color:#e6d0a0;text-align:center;padding:30px 24px;border-top:6px solid #2a1a0e;border-bottom:2px solid #6b5436"><div style="font-family:Oswald,sans-serif;letter-spacing:.5em;font-size:13px;color:#f4d58a">— INTERMISSION —</div><div style="font-family:Rye,serif;font-size:28px;margin-top:8px">Please silence your Slack notifications. This is a saloon.</div></div>
+<div class="pad" style="max-width:1180px;margin:0 auto;padding:56px 40px 64px"><div class="saloon"><div id="duel"><div style="text-align:center;margin-bottom:22px"><div style="font-family:Oswald,sans-serif;letter-spacing:.3em;font-size:13px;font-weight:700;color:#8f2f14">HIGH NOON</div><h2 class="chh h2s" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;line-height:1">The Duel</h2><p style="margin:0 auto;max-width:520px;font-size:16px;line-height:1.55">Tap to start, wait, then tap the instant you see <b>DRAW!</b> Faster than a code review. Probably.</p></div><div>
+<button id="duel-btn" class="arena" type="button" data-s="idle"><span id="duel-msg">Tap to start</span><small id="duel-sub">Then wait for it…</small></button>
+<div class="duel-meta"><span>Last: <b id="duel-last">—</b> ms</span><span>Best: <b id="duel-best">—</b> ms</span></div>
+<div style="text-align:center"><button id="duel-share" type="button">Challenge a friend</button></div>
+<div id="duel-live" aria-live="polite" style="position:absolute;left:-9999px"></div>
+</div></div><div id="sheriff"><div style="text-align:center;margin-bottom:22px"><div style="font-family:Oswald,sans-serif;letter-spacing:.3em;font-size:13px;font-weight:700;color:#8f2f14">THE SHERIFF’S OFFICE</div><h2 class="chh h2s" style="margin:6px 0 8px;font-family:Rye,serif;font-weight:400;line-height:1">Ask the Sheriff</h2><p style="margin:0 auto;max-width:520px;font-size:16px;line-height:1.55">The sheriff keeps the file. <i>(Keyword-powered, no AI, nothing leaves your browser.)</i></p></div><div style="border:4px solid #2a1a0e;background:#efdcae">
+<div id="sh-log" role="log" aria-live="polite" aria-label="Conversation with the sheriff" style="padding:20px;min-height:150px;max-height:420px;overflow-y:auto;display:flex;flex-direction:column;gap:12px"></div>
+<div id="sh-chips" style="display:flex;flex-wrap:wrap;gap:8px;padding:0 20px 16px"></div>
+<form id="sh-form" style="display:flex;border-top:4px solid #2a1a0e"><label for="sh-input" style="position:absolute;left:-9999px">Ask the sheriff a question</label><input id="sh-input" type="text" autocomplete="off" maxlength="120" placeholder="Ask about open source, fuzzing, hiring…" style="flex:1;min-width:0;border:0;border-radius:0;padding:16px;font-family:inherit;font-size:16px;background:#e6d0a0;color:#2a1a0e"><button type="submit" style="min-height:52px;padding:0 22px;background:#2a1a0e;color:#f4d58a;border:0;font-family:Oswald,sans-serif;letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:13px;cursor:pointer">Ask</button></form>
+</div></div></div></div>
+<div style="background:#2a1a0e;color:#e6d0a0;border-top:6px solid #8f2f14"><div class="pad" style="max-width:1180px;margin:0 auto;padding:16px 40px 40px"><div id="kids" style="padding-top:40px"><div style="text-align:center;margin-bottom:28px"><div style="font-family:Oswald,sans-serif;letter-spacing:.35em;font-size:13px;font-weight:700;color:#f4d58a">THE LITTLE DEPUTIES</div><h2 class="jh" style="margin:6px 0 10px;font-family:Rye,serif;font-weight:400;font-size:64px;line-height:1;color:#f4d58a">Kids’ Corner</h2><p style="margin:0 auto;max-width:620px;font-size:16px;line-height:1.6">Toddler games, built for an iPad and a very small sheriff. One canvas each, zero dependencies, zero ads, zero tantrums.*</p></div>
 <div class="kids"><a class="kidcard" href="/play/"><b>Play!</b><span style="font-size:14px;line-height:1.5">Tap, discover, repeat.</span></a><a class="kidcard" href="/shop/"><b>Shop!</b><span style="font-size:14px;line-height:1.5">Supermarket checkout.</span></a><a class="kidcard" href="/cook/"><b>Pizza!</b><span style="font-size:14px;line-height:1.5">Run the pizza kitchen.</span></a><a class="kidcard" href="/wash/"><b>Wash!</b><span style="font-size:14px;line-height:1.5">The car wash.</span></a><a class="kidcard" href="/vet/"><b>Doctor!</b><span style="font-size:14px;line-height:1.5">The animal doctor.</span></a></div>
 <p style="margin:18px 0 0;text-align:center;font-size:13px;font-style:italic;color:#d8c490">*Results may vary. The sheriff accepts no liability for snack-related incidents.</p></div>
-<div style="margin-top:56px;padding-top:24px;border-top:2px solid #6b5436;text-align:center"><div style="font-family:Rye,serif;font-size:clamp(34px,10vw,44px);color:#f4d58a;margin-bottom:6px">Adiós, amigo.</div><div style="font-size:15px;font-style:italic;margin-bottom:14px">main is protected. So am I.</div><div class="foot" style="font-size:14px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap"><span>© 2026 Oleksii Syniakov · Munich</span><span>♪ Original synthesized score. No Morricone was harmed.</span><span id="sky-label"></span><a href="https://www.linkedin.com/in/osyniakov">LinkedIn</a><a href="https://github.com/osyniakov">GitHub</a></div></div>
-</div></div>
+</div></div></main>
+<footer style="background:#2a1a0e;color:#e6d0a0"><div class="pad" style="max-width:1180px;margin:0 auto;padding:0 40px 40px"><div style="margin-top:56px;padding-top:24px;border-top:2px solid #6b5436;text-align:center"><div style="font-family:Rye,serif;font-size:clamp(34px,10vw,44px);color:#f4d58a;margin-bottom:6px">Adiós, amigo.</div><div style="font-size:15px;font-style:italic;margin-bottom:14px">main is protected. So am I.</div><div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:6px 0 22px"><a class="fbtn p" href="https://www.linkedin.com/in/osyniakov" target="_blank" rel="noopener">LinkedIn ↗</a><a class="fbtn" href="https://github.com/osyniakov" target="_blank" rel="noopener">GitHub ↗</a></div><div class="foot" style="font-size:14px;display:flex;justify-content:center;gap:8px 24px;flex-wrap:wrap"><span><span class="sym">©</span> 2026 Oleksii Syniakov · Munich</span><span><span class="sym">♪</span> Original synthesized score. No Morricone was harmed.</span><span id="sky-label"></span></div></div></div></footer>
 </div>
 </div>
+<button id="snd" type="button" aria-pressed="false"><span class="sym">♪</span> Sound: off</button>
 <script>
 (function(){
   var ctx,master,noise,timer,step=0,next=0,holes=[];
@@ -281,7 +328,7 @@ html.intro body{overflow:hidden}
     step=0; next=c.currentTime+.15; timer=setInterval(sched,100);
   }
   function bang(){
-    var c=ensure(); if(!c)return; if(c.state==='suspended')c.resume();
+    if(!ctx||ctx.state!=='running')return; var c=ctx;
     var t=c.currentTime,n=c.createBufferSource(); n.buffer=noise;
     var f=c.createBiquadFilter(); f.type='lowpass'; f.frequency.setValueAtTime(5000,t); f.frequency.exponentialRampToValueAtTime(300,t+.3);
     var g=c.createGain(); g.gain.setValueAtTime(.9,t); g.gain.exponentialRampToValueAtTime(.0001,t+.45);
@@ -293,14 +340,17 @@ html.intro body{overflow:hidden}
     try{ if(navigator.audioSession) navigator.audioSession.type='playback'; }catch(e){}
     try{ var a=document.createElement('audio'); a.setAttribute('playsinline',''); a.src='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA='; var pr=a.play(); if(pr&&pr.catch)pr.catch(function(){}); }catch(e){}
   }
-  function first(){
-    document.removeEventListener('click',first,true); document.removeEventListener('touchend',first,true);
-    try{unlock();startMusic();}catch(e){}
-  }
-  document.addEventListener('click',first,true); document.addEventListener('touchend',first,true);
-  document.addEventListener('visibilitychange',function(){ if(ctx){ if(document.hidden)ctx.suspend(); else ctx.resume(); } });
+  var snd=document.getElementById('snd'),on=false;
+  function label(){snd.setAttribute('aria-pressed',on?'true':'false');snd.innerHTML='<span class="sym">\u266A</span> Sound: '+(on?'on':'off');}
+  snd.addEventListener('click',function(){
+    if(!ctx||!timer){unlock();startMusic();on=!!timer;}
+    else if(ctx.state==='running'){ctx.suspend();on=false;}
+    else{ctx.resume();on=true;}
+    label();
+  });
+  document.addEventListener('visibilitychange',function(){ if(!ctx)return; if(document.hidden)ctx.suspend(); else if(on)ctx.resume(); });
   btn.addEventListener('click',function(e){
-    try{startMusic();bang();}catch(err){}
+    try{bang();}catch(err){}
     var r=hero.getBoundingClientRect(),x=50+Math.random()*40,y=20+Math.random()*60;
     if(e.clientX||e.clientY){x=(e.clientX-r.left)/r.width*100;y=(e.clientY-r.top)/r.height*100;}
     var h=document.createElement('div'); h.setAttribute('aria-hidden','true');
@@ -316,11 +366,11 @@ html.intro body{overflow:hidden}
     site.inert=true; var done=false;
     function end(){
       if(done)return; done=true; site.inert=false;
-      try{sessionStorage.setItem('introSeen','1');}catch(e){}
+      try{sessionStorage.setItem('introSeen','1');localStorage.setItem('introSeenAt',Date.now());}catch(e){}
       intro.classList.add('out');
       setTimeout(function(){root.classList.remove('intro');intro.remove();},520);
     }
-    setTimeout(end,4300);
+    setTimeout(end,3000);
     intro.addEventListener('click',end);
     document.addEventListener('keydown',function(e){if(e.key==='Escape')end();});
     document.getElementById('introSkip').focus({preventScroll:true});
